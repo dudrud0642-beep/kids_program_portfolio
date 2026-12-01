@@ -1,7 +1,7 @@
 /* 자동 생성: scripts/build-data.js — 직접 고치지 말고 data/raw/의 수집 결과를 고친 뒤 다시 실행하세요 */
 window.KIDS_DATA = {
  "region": "도봉구",
- "collectedAt": "2026-11-30",
+ "collectedAt": "2026-12-01",
  "types": [
   {
    "key": "library",
@@ -44,7 +44,7 @@ window.KIDS_DATA = {
    "note": null,
    "method": "public",
    "statusKey": "seoul-api",
-   "collectedAt": "2026-11-30"
+   "collectedAt": "2026-12-01"
   },
   {
    "key": "childcare",
@@ -1453,34 +1453,6 @@ window.KIDS_DATA = {
    "firstSeen": "2026-11-23"
   },
   {
-   "id": "unilib-14tx2jb",
-   "org": "unilib",
-   "title": "2026년 초등저학년 <그림책 놀이로 키우는 문해력 교실> 회원 모집",
-   "facility": "도봉구청 행복작은도서관",
-   "category": "독서문화프로그램",
-   "target": "초등학교 1,2학년",
-   "ageTags": [
-    "elem-low"
-   ],
-   "programStart": "2026-03-24",
-   "programEnd": "2026-11-30",
-   "schedule": "15:30~16:30 (화 요일)",
-   "sessions": null,
-   "applyStart": "2026-03-05",
-   "applyEnd": "2026-03-24",
-   "applyMethod": "선착순",
-   "capacity": 8,
-   "applied": 12,
-   "fee": 0,
-   "feeText": "무료",
-   "statusText": "기간종료",
-   "url": "https://www.unilib.dobong.kr/edusat/view.do?edu_idx=5783",
-   "image": null,
-   "description": "새 학기, 우리 아이가 학교 생활에 잘 적응할지, 알림장은 스스로 잘 읽을 수 있을지 걱정 반 설렘 반이시죠? 그런 부모님의 마음을 담아, 아이들이 ‘글자’를 넘어 ‘세상’을 읽는 즐거움을 배울 수 있는 특별한 시간을 준비했습니다. 또래 친구들과 조잘조잘 이야기를 나누고, 손으로 무언가를 만들어가는 ‘행복한 문해력 놀이터’로 초대합니다!",
-   "area": "방학동",
-   "firstSeen": null
-  },
-  {
    "id": "yeyak-1qfc95h",
    "org": "yeyak",
    "title": "[도서관 개관 5주년 기념] 어린이 독서체험 프로그램 &lt;따뜻한 손길, 그림으로 꽃 피우다&gt;",
@@ -1539,36 +1511,6 @@ window.KIDS_DATA = {
    "firstSeen": "2026-11-24"
   },
   {
-   "id": "yeyak-1su4owk",
-   "org": "yeyak",
-   "title": "[도봉구] 11월 무수골 녹색복지센터[산림치유센터] 아기자기 무수골(6~13세 가족)",
-   "facility": "무수골 녹색복지센터(산림치유센터)",
-   "category": "문화체험 > 산림여가",
-   "target": "가족(4~11세 가족)",
-   "ageTags": [
-    "elem-low",
-    "elem-high",
-    "family"
-   ],
-   "programStart": "2026-11-01",
-   "programEnd": "2026-11-30",
-   "schedule": "14:00~16:00",
-   "sessions": null,
-   "applyStart": "2026-10-20",
-   "applyEnd": "2026-11-29",
-   "applyMethod": "온라인 예약 (서울시 공공서비스예약) · 10/20 10:00부터",
-   "capacity": null,
-   "applied": null,
-   "fee": null,
-   "feeText": "유료",
-   "statusText": "접수종료",
-   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261018132808571064",
-   "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1792297786221I6LKVOYACQZG317OCT4WUKRMP",
-   "description": "무수골 녹색복지센터(산림치유센터)는 바쁜 일상에 지친 주민들 누구나 자연을 통해 몸과 마음을 치유하는 도심 속 힐링공간 입니다 . 역사와 자연이 어우러진 치유과 회복의 쉼터 , 무수골 녹색복지 숲에서 건강 돌봄 함께 해요 ! 문 의 : 무수골녹색복지센터(산림치유센터) / 02-2091-3463 결제는 현장에서 합니다!!(예약사이트 결제 불가) ※ 이용 료 감면 50% 감면 가 . 도봉구민 나 . 장애인 다 . 경로우대자 (65세 이상) 라. 다둥이행복카드소지 및 등재자 마. 다문화가정 바. 북한이탈주민 전액 감면 가 . 기초생활수급…",
-   "area": "도봉동",
-   "firstSeen": "2026-10-19"
-  },
-  {
    "id": "yeyak-dkxil4",
    "org": "yeyak",
    "title": "[도봉구] 12월 무수골 녹색복지센터[산림치유센터] 아기자기 무수골(6~13세 가족)",
@@ -1621,7 +1563,7 @@ window.KIDS_DATA = {
    "applied": null,
    "fee": 0,
    "feeText": "무료",
-   "statusText": "접수중",
+   "statusText": "예약마감",
    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261118174230321375",
    "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794991374036I18WNCVZ8KJIHIX0YRPFS5JJB",
    "description": null,
@@ -1668,12 +1610,12 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-11-30",
-   "programEnd": "2026-12-07",
+   "programStart": "2026-12-01",
+   "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-11-30",
-   "applyEnd": "2026-12-07",
+   "applyStart": "2026-12-01",
+   "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
    "applied": null,
@@ -1696,12 +1638,12 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-11-30",
-   "programEnd": "2026-12-07",
+   "programStart": "2026-12-01",
+   "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-11-30",
-   "applyEnd": "2026-12-07",
+   "applyStart": "2026-12-01",
+   "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
    "applied": null,
@@ -1724,12 +1666,12 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-11-30",
-   "programEnd": "2026-12-07",
+   "programStart": "2026-12-01",
+   "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-11-30",
-   "applyEnd": "2026-12-07",
+   "applyStart": "2026-12-01",
+   "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
    "applied": null,
@@ -1752,12 +1694,12 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-11-30",
-   "programEnd": "2026-12-07",
+   "programStart": "2026-12-01",
+   "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-11-30",
-   "applyEnd": "2026-12-07",
+   "applyStart": "2026-12-01",
+   "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
    "applied": null,
@@ -1780,12 +1722,12 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-11-30",
-   "programEnd": "2026-12-07",
+   "programStart": "2026-12-01",
+   "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-11-30",
-   "applyEnd": "2026-12-07",
+   "applyStart": "2026-12-01",
+   "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
    "applied": null,
@@ -1808,12 +1750,12 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-11-30",
-   "programEnd": "2026-12-07",
+   "programStart": "2026-12-01",
+   "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-11-30",
-   "applyEnd": "2026-12-07",
+   "applyStart": "2026-12-01",
+   "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
    "applied": null,
@@ -1836,12 +1778,12 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-11-30",
-   "programEnd": "2026-12-07",
+   "programStart": "2026-12-01",
+   "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-11-30",
-   "applyEnd": "2026-12-07",
+   "applyStart": "2026-12-01",
+   "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
    "applied": null,
@@ -1864,12 +1806,12 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-11-30",
-   "programEnd": "2026-12-07",
+   "programStart": "2026-12-01",
+   "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-11-30",
-   "applyEnd": "2026-12-07",
+   "applyStart": "2026-12-01",
+   "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
    "applied": null,
