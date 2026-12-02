@@ -1,21 +1,21 @@
 /* 자동 생성: scripts/update.js — 출처별 마지막 수집 결과 */
 window.KIDS_STATUS = {
- "updatedAt": "2026-12-01T18:41+09:00",
+ "updatedAt": "2026-12-03T01:32+09:00",
  "sources": {
   "seoul-api": {
    "name": "서울시 공공서비스예약",
    "schedule": "daily",
    "ok": true,
-   "lastAttempt": "2026-12-01T18:41+09:00",
-   "lastSuccess": "2026-12-01T18:41+09:00",
-   "count": 401,
+   "lastAttempt": "2026-12-03T01:32+09:00",
+   "lastSuccess": "2026-12-03T01:32+09:00",
+   "count": 411,
    "error": null
   },
   "11100/family": {
    "name": "도봉구 가족센터",
    "schedule": "twice-weekly",
    "ok": false,
-   "lastAttempt": "2026-11-30T11:21+09:00",
+   "lastAttempt": "2026-12-03T01:32+09:00",
    "lastSuccess": "2026-11-09T09:24+09:00",
    "count": 2,
    "error": "[familynet] 실패: https://dobong.familynet.or.kr/robots.txt: HTTP 400"
@@ -24,8 +24,8 @@ window.KIDS_STATUS = {
    "name": "노원구육아종합지원센터",
    "schedule": "twice-weekly",
    "ok": true,
-   "lastAttempt": "2026-11-30T11:21+09:00",
-   "lastSuccess": "2026-11-30T11:21+09:00",
+   "lastAttempt": "2026-12-03T01:32+09:00",
+   "lastSuccess": "2026-12-03T01:32+09:00",
    "count": 14,
    "error": null
   },
@@ -33,7 +33,7 @@ window.KIDS_STATUS = {
    "name": "노원구가족센터",
    "schedule": "twice-weekly",
    "ok": false,
-   "lastAttempt": "2026-11-30T11:21+09:00",
+   "lastAttempt": "2026-12-03T01:32+09:00",
    "lastSuccess": "2026-11-09T09:24+09:00",
    "count": 23,
    "error": "[familynet] 실패: https://nowon.familynet.or.kr/robots.txt: HTTP 400"
@@ -42,8 +42,8 @@ window.KIDS_STATUS = {
    "name": "도봉구통합도서관",
    "schedule": "twice-weekly",
    "ok": true,
-   "lastAttempt": "2026-11-30T11:21+09:00",
-   "lastSuccess": "2026-11-30T11:21+09:00",
+   "lastAttempt": "2026-12-03T01:32+09:00",
+   "lastSuccess": "2026-12-03T01:32+09:00",
    "count": 34,
    "error": null
   },
@@ -51,8 +51,8 @@ window.KIDS_STATUS = {
    "name": "도봉문화재단",
    "schedule": "twice-weekly",
    "ok": true,
-   "lastAttempt": "2026-11-30T11:21+09:00",
-   "lastSuccess": "2026-11-30T11:21+09:00",
+   "lastAttempt": "2026-12-03T01:32+09:00",
+   "lastSuccess": "2026-12-03T01:32+09:00",
    "count": 0,
    "error": null
   },
@@ -60,8 +60,8 @@ window.KIDS_STATUS = {
    "name": "둘리뮤지엄",
    "schedule": "twice-weekly",
    "ok": true,
-   "lastAttempt": "2026-11-30T11:21+09:00",
-   "lastSuccess": "2026-11-30T11:21+09:00",
+   "lastAttempt": "2026-12-03T01:32+09:00",
+   "lastSuccess": "2026-12-03T01:32+09:00",
    "count": 1,
    "error": null
   }
