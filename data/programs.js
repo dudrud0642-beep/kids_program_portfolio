@@ -1,7 +1,7 @@
 /* 자동 생성: scripts/build-data.js — 직접 고치지 말고 data/raw/의 수집 결과를 고친 뒤 다시 실행하세요 */
 window.KIDS_DATA = {
  "region": "도봉구",
- "collectedAt": "2026-12-03",
+ "collectedAt": "2026-12-04",
  "types": [
   {
    "key": "library",
@@ -44,7 +44,7 @@ window.KIDS_DATA = {
    "note": null,
    "method": "public",
    "statusKey": "seoul-api",
-   "collectedAt": "2026-12-03"
+   "collectedAt": "2026-12-04"
   },
   {
    "key": "childcare",
@@ -881,63 +881,6 @@ window.KIDS_DATA = {
    "firstSeen": "2026-11-30"
   },
   {
-   "id": "unilib-18zyche",
-   "org": "unilib",
-   "title": "도서관 밀착형 영어성장기 영어·독서 프로그램(추가)(인터넷접수)",
-   "facility": "학마을도서관",
-   "category": "독서문화프로그램",
-   "target": "초등 3~6학년",
-   "ageTags": [
-    "elem-low",
-    "elem-high"
-   ],
-   "programStart": "2026-09-10",
-   "programEnd": "2026-12-03",
-   "schedule": "16:00~17:30 (목 요일)",
-   "sessions": null,
-   "applyStart": "2026-09-04",
-   "applyEnd": "2026-09-07",
-   "applyMethod": "선착순",
-   "capacity": 5,
-   "applied": 2,
-   "fee": 0,
-   "feeText": "무료",
-   "statusText": "기간종료",
-   "url": "https://www.unilib.dobong.kr/edusat/view.do?edu_idx=6190",
-   "image": null,
-   "description": null,
-   "area": "방학동",
-   "firstSeen": null
-  },
-  {
-   "id": "unilib-ambko4",
-   "org": "unilib",
-   "title": "도서관 밀착형 영어성장기 영어·독서 프로그램(추가)(인터넷 접수)",
-   "facility": "학마을도서관",
-   "category": "독서문화프로그램",
-   "target": "초등 4~6학년",
-   "ageTags": [
-    "elem-high"
-   ],
-   "programStart": "2026-09-10",
-   "programEnd": "2026-12-03",
-   "schedule": "16:00~17:30 (화,목 요일)",
-   "sessions": null,
-   "applyStart": "2026-08-30",
-   "applyEnd": "2026-09-04",
-   "applyMethod": "전화접수",
-   "capacity": 8,
-   "applied": null,
-   "fee": 0,
-   "feeText": "무료",
-   "statusText": "기간종료",
-   "url": "https://www.unilib.dobong.kr/edusat/view.do?edu_idx=6178",
-   "image": null,
-   "description": null,
-   "area": "방학동",
-   "firstSeen": null
-  },
-  {
    "id": "unilib-1wl2y2a",
    "org": "unilib",
    "title": "[기적의책놀이터] 이야기가 피어나는 그림책 시간(2부)",
@@ -1632,11 +1575,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-02",
+   "programStart": "2026-12-03",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-02",
+   "applyStart": "2026-12-03",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1660,11 +1603,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-02",
+   "programStart": "2026-12-03",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-02",
+   "applyStart": "2026-12-03",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1688,11 +1631,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-02",
+   "programStart": "2026-12-03",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-02",
+   "applyStart": "2026-12-03",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1716,11 +1659,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-02",
+   "programStart": "2026-12-03",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-02",
+   "applyStart": "2026-12-03",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1744,11 +1687,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-02",
+   "programStart": "2026-12-03",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-02",
+   "applyStart": "2026-12-03",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1772,11 +1715,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-02",
+   "programStart": "2026-12-03",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-02",
+   "applyStart": "2026-12-03",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1800,11 +1743,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-02",
+   "programStart": "2026-12-03",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-02",
+   "applyStart": "2026-12-03",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1828,11 +1771,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-02",
+   "programStart": "2026-12-03",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-02",
+   "applyStart": "2026-12-03",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1927,7 +1870,7 @@ window.KIDS_DATA = {
    "applied": null,
    "fee": null,
    "feeText": "유료",
-   "statusText": "접수중",
+   "statusText": "예약마감",
    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261128144527039501",
    "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795844955484L4KQU7SK8QKN7RD7VD2Z1RKFS",
    "description": "겨울방학 특별프로그램 ☃️ 라임 윈터스쿨 🏫 🎤여러분 오래 기다리셨습니다. 서울로봇인공지능과학관 a.k.a 라임(RAIM) 에서 겨울방학 특별 프로그램 '라임 윈터스쿨' 로 여러분들을 다시 만나러 왔습니다!👏👏 로봇 과 AI , 그리고 메이킹 까지! 이번 겨울방학은 라임(RAIM)에서 만날까요? 🪄 접수 : 26. 12. 1. 10:00 ~ 서울시공공서비스예약 접수시작 *참여자의 이름 과 나이 를 꼭 적어주세요.* 잠깐! * 라임 윈터스쿨은 '4차시' 수업입니다.* *라임 윈터스쿨은 프로그램마다 운영일자가 다르므로 신청시 …",
