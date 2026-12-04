@@ -1528,7 +1528,7 @@ window.KIDS_DATA = {
    "applied": null,
    "fee": 0,
    "feeText": "무료",
-   "statusText": "예약마감",
+   "statusText": "접수중",
    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261118174230321375",
    "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794991374036I18WNCVZ8KJIHIX0YRPFS5JJB",
    "description": null,
@@ -1575,11 +1575,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-03",
+   "programStart": "2026-12-04",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-03",
+   "applyStart": "2026-12-04",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1603,11 +1603,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-03",
+   "programStart": "2026-12-04",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-03",
+   "applyStart": "2026-12-04",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1631,11 +1631,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-03",
+   "programStart": "2026-12-04",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-03",
+   "applyStart": "2026-12-04",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1659,11 +1659,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-03",
+   "programStart": "2026-12-04",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-03",
+   "applyStart": "2026-12-04",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1687,11 +1687,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-03",
+   "programStart": "2026-12-04",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-03",
+   "applyStart": "2026-12-04",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1715,11 +1715,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-03",
+   "programStart": "2026-12-04",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-03",
+   "applyStart": "2026-12-04",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1743,11 +1743,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-03",
+   "programStart": "2026-12-04",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-03",
+   "applyStart": "2026-12-04",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1771,11 +1771,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-03",
+   "programStart": "2026-12-04",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-03",
+   "applyStart": "2026-12-04",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1934,6 +1934,35 @@ window.KIDS_DATA = {
    "description": "겨울방학 특별프로그램 ☃️ 라임 윈터스쿨 🏫 🎤여러분 오래 기다리셨습니다. 서울로봇인공지능과학관 a.k.a 라임(RAIM) 에서 겨울방학 특별 프로그램 '라임 윈터스쿨' 로 여러분들을 다시 만나러 왔습니다!👏👏 로봇 과 AI , 그리고 메이킹 까지! 이번 겨울방학은 라임(RAIM)에서 만날까요? 🪄 접수 : 26. 12. 1. 10:00 ~ 서울시공공서비스예약 접수시작 *참여자의 이름 과 나이 를 꼭 적어주세요.* 잠깐! * 라임 윈터스쿨은 '4차시' 수업입니다.* *라임 윈터스쿨은 프로그램마다 운영일자가 다르므로 신청시 …",
    "area": "창동",
    "firstSeen": "2026-11-29"
+  },
+  {
+   "id": "yeyak-4ojjpq",
+   "org": "yeyak",
+   "title": "[일일/어린이] AI는 마법사일까? - 꼬마 AI탐정단의 세 가지 미션",
+   "facility": "서울로봇인공지능과학관",
+   "category": "교육강좌 > 자연/과학",
+   "target": "어린이(2017~2020년생)",
+   "ageTags": [
+    "elem-low",
+    "elem-high"
+   ],
+   "programStart": "2026-12-04",
+   "programEnd": "2026-12-27",
+   "schedule": "13:00~14:00",
+   "sessions": null,
+   "applyStart": "2026-12-04",
+   "applyEnd": "2026-12-26",
+   "applyMethod": "온라인 예약 (서울시 공공서비스예약) · 12/04 10:00부터",
+   "capacity": null,
+   "applied": null,
+   "fee": 0,
+   "feeText": "무료",
+   "statusText": "안내중",
+   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261203153112452771",
+   "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796282806827C1R7S7UKQ5U1EBPNMR3KGYYLG",
+   "description": "서울로봇인공지능과학관 협업 프로그램 AI는 마법사일까? -꼬마 AI탐정단의 세 가지 미션- \"AI가 상상 속 친구를 불러낼 수 있을까요?\"🤖✨ 선생님과 함께 AI의 신기하고 특별한 능력을 직접 만나보고 🎲부모님과 함께하는 즐거운 게임 속에서 AI를 똑똑하고 안전하게 사용하는 방법도 자연스럽게 배워요. ☃️겨울방학, 가족과 함께 AI와 친구가 되는 특별한 시간을 만들어보세요.🪄 ⭐아이와 보호자가 함께 참여하는 가족 프로그램입니다.⭐ 많은 관심과 참여를 기다립니다. ____________________________ _______…",
+   "area": "창동",
+   "firstSeen": "2026-12-04"
   }
  ]
 };
