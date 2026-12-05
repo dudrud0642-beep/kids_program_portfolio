@@ -1,7 +1,7 @@
 /* 자동 생성: scripts/build-data.js — 직접 고치지 말고 data/raw/의 수집 결과를 고친 뒤 다시 실행하세요 */
 window.KIDS_DATA = {
  "region": "도봉구",
- "collectedAt": "2026-12-04",
+ "collectedAt": "2026-12-05",
  "types": [
   {
    "key": "library",
@@ -44,7 +44,7 @@ window.KIDS_DATA = {
    "note": null,
    "method": "public",
    "statusKey": "seoul-api",
-   "collectedAt": "2026-12-04"
+   "collectedAt": "2026-12-05"
   },
   {
    "key": "childcare",
@@ -315,15 +315,6 @@ window.KIDS_DATA = {
    "url": null,
    "lat": null,
    "lng": null
-  },
-  {
-   "org": "yeyak",
-   "name": "김근태기념도서관",
-   "address": null,
-   "area": "도봉동",
-   "url": null,
-   "lat": 37.68767,
-   "lng": 127.04402
   },
   {
    "org": "yeyak",
@@ -1389,64 +1380,6 @@ window.KIDS_DATA = {
    "firstSeen": "2026-12-03"
   },
   {
-   "id": "unilib-15qklu",
-   "org": "unilib",
-   "title": "[도서관 개관 5주년 기념] 어린이 독서체험 프로그램 <따뜻한 손길, 그림으로 꽃 피우다>",
-   "facility": "김근태기념도서관",
-   "category": "독서문화프로그램",
-   "target": "초등 저학년 (만7세~10세)",
-   "ageTags": [
-    "preschool",
-    "elem-low"
-   ],
-   "programStart": "2026-12-04",
-   "programEnd": "2026-12-04",
-   "schedule": "오후 4시~5시 (금 요일)",
-   "sessions": null,
-   "applyStart": "2026-11-20",
-   "applyEnd": "2026-12-04",
-   "applyMethod": "선착순",
-   "capacity": 15,
-   "applied": 2,
-   "fee": 0,
-   "feeText": "무료",
-   "statusText": "접수중",
-   "url": "https://www.unilib.dobong.kr/edusat/view.do?edu_idx=6349",
-   "image": null,
-   "description": "그림책 작가 온화와 함께 그림책 속 민주주의를 만나고 나와 다른 사람을 소중히 여기는 마음을 배워요. 나의 생각과 경험을 그림으로 표현하고 함께 나누며 따뜻한 배려와 연대의 의미를 느껴봅니다.",
-   "area": "도봉동",
-   "firstSeen": "2026-11-23"
-  },
-  {
-   "id": "yeyak-1qfc95h",
-   "org": "yeyak",
-   "title": "[도서관 개관 5주년 기념] 어린이 독서체험 프로그램 &lt;따뜻한 손길, 그림으로 꽃 피우다&gt;",
-   "facility": "김근태기념도서관",
-   "category": "문화체험 > 교육체험",
-   "target": "어린이",
-   "ageTags": [
-    "elem-low",
-    "elem-high"
-   ],
-   "programStart": "2026-12-04",
-   "programEnd": "2026-12-04",
-   "schedule": null,
-   "sessions": null,
-   "applyStart": "2026-11-22",
-   "applyEnd": "2026-12-04",
-   "applyMethod": "온라인 예약 (서울시 공공서비스예약) · 11/22 09:00부터",
-   "capacity": null,
-   "applied": null,
-   "fee": 0,
-   "feeText": "무료",
-   "statusText": "접수중",
-   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261122085406135970",
-   "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17953052459019T1UFHEFNYZD2ZABQ8TO6MFVA",
-   "description": "[도서관 개관 5주년 기념 어린이 독서체험 프로그램] 따뜻한 손길, 그림으로 꽃 피우다 그림책 작가 온화와 함께 그림책 속 민주주의를 만나고 나와 다른 사람을 소중히 여기는 마음을 배워요. 나의 생각과 경험을 그림으로 표현하고 함께 나누며 따뜻한 배려와 연대의 의미를 느껴봅니다. ○ 진행 : 그림책 작가 온화 ○ 활동도서 : <멋진 민주 단어> (서현·소복이·한정민, 사계절, 2024) ○ 대상 : 초등 저학년(만7세~10세) 15명 ○ 일시 : 12월 4일(금) 16시~17시 (1시간) ○ 장소 : 김근태기념도서관 민주주의놀이터(…",
-   "area": "도봉동",
-   "firstSeen": "2026-11-23"
-  },
-  {
    "id": "yeyak-1544bzu",
    "org": "yeyak",
    "title": "[초안산가드닝센터][금요일][토요일]12월/가드닝/셀프플랜팅",
@@ -1528,7 +1461,7 @@ window.KIDS_DATA = {
    "applied": null,
    "fee": 0,
    "feeText": "무료",
-   "statusText": "접수중",
+   "statusText": "예약마감",
    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261118174230321375",
    "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794991374036I18WNCVZ8KJIHIX0YRPFS5JJB",
    "description": null,
@@ -1575,11 +1508,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-04",
+   "programStart": "2026-12-05",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-04",
+   "applyStart": "2026-12-05",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1603,11 +1536,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-04",
+   "programStart": "2026-12-05",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-04",
+   "applyStart": "2026-12-05",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1631,11 +1564,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-04",
+   "programStart": "2026-12-05",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-04",
+   "applyStart": "2026-12-05",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1659,11 +1592,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-04",
+   "programStart": "2026-12-05",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-04",
+   "applyStart": "2026-12-05",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1687,11 +1620,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-04",
+   "programStart": "2026-12-05",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-04",
+   "applyStart": "2026-12-05",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1715,11 +1648,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-04",
+   "programStart": "2026-12-05",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-04",
+   "applyStart": "2026-12-05",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1743,11 +1676,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-04",
+   "programStart": "2026-12-05",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-04",
+   "applyStart": "2026-12-05",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1771,11 +1704,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-04",
+   "programStart": "2026-12-05",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-04",
+   "applyStart": "2026-12-05",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1957,7 +1890,7 @@ window.KIDS_DATA = {
    "applied": null,
    "fee": 0,
    "feeText": "무료",
-   "statusText": "안내중",
+   "statusText": "예약마감",
    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261203153112452771",
    "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796282806827C1R7S7UKQ5U1EBPNMR3KGYYLG",
    "description": "서울로봇인공지능과학관 협업 프로그램 AI는 마법사일까? -꼬마 AI탐정단의 세 가지 미션- \"AI가 상상 속 친구를 불러낼 수 있을까요?\"🤖✨ 선생님과 함께 AI의 신기하고 특별한 능력을 직접 만나보고 🎲부모님과 함께하는 즐거운 게임 속에서 AI를 똑똑하고 안전하게 사용하는 방법도 자연스럽게 배워요. ☃️겨울방학, 가족과 함께 AI와 친구가 되는 특별한 시간을 만들어보세요.🪄 ⭐아이와 보호자가 함께 참여하는 가족 프로그램입니다.⭐ 많은 관심과 참여를 기다립니다. ____________________________ _______…",
