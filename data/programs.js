@@ -1,7 +1,7 @@
 /* 자동 생성: scripts/build-data.js — 직접 고치지 말고 data/raw/의 수집 결과를 고친 뒤 다시 실행하세요 */
 window.KIDS_DATA = {
  "region": "도봉구",
- "collectedAt": "2026-12-06",
+ "collectedAt": "2026-12-07",
  "types": [
   {
    "key": "library",
@@ -22,7 +22,7 @@ window.KIDS_DATA = {
    "note": null,
    "method": "crawl",
    "statusKey": "11100/unilib",
-   "collectedAt": "2026-12-03"
+   "collectedAt": "2026-12-07"
   },
   {
    "key": "dbfac",
@@ -33,7 +33,7 @@ window.KIDS_DATA = {
    "note": null,
    "method": "crawl",
    "statusKey": "11100/dbfac",
-   "collectedAt": "2026-12-03"
+   "collectedAt": "2026-12-07"
   },
   {
    "key": "yeyak",
@@ -44,7 +44,7 @@ window.KIDS_DATA = {
    "note": null,
    "method": "public",
    "statusKey": "seoul-api",
-   "collectedAt": "2026-12-06"
+   "collectedAt": "2026-12-07"
   },
   {
    "key": "childcare",
@@ -132,7 +132,7 @@ window.KIDS_DATA = {
    "note": null,
    "method": "crawl",
    "statusKey": "11100/dooly",
-   "collectedAt": "2026-12-03"
+   "collectedAt": "2026-12-07"
   }
  ],
  "facilities": [
@@ -345,6 +345,15 @@ window.KIDS_DATA = {
   },
   {
    "org": "yeyak",
+   "name": "서울시립 사진미술관",
+   "address": null,
+   "area": "창동",
+   "url": null,
+   "lat": 37.655322,
+   "lng": 127.049004
+  },
+  {
+   "org": "yeyak",
    "name": "서울특별시 도봉구 노해로 227 (쌍문동)",
    "address": null,
    "area": "쌍문동",
@@ -517,10 +526,10 @@ window.KIDS_DATA = {
    "applyEnd": "2026-12-18",
    "applyMethod": "선착순",
    "capacity": 15,
-   "applied": 6,
+   "applied": 16,
    "fee": 0,
    "feeText": "무료",
-   "statusText": "접수중",
+   "statusText": "대기접수",
    "url": "https://www.unilib.dobong.kr/edusat/view.do?edu_idx=6378",
    "image": null,
    "description": null,
@@ -545,10 +554,10 @@ window.KIDS_DATA = {
    "applyEnd": "2026-12-09",
    "applyMethod": "선착순",
    "capacity": 10,
-   "applied": 9,
+   "applied": 11,
    "fee": 0,
    "feeText": "무료",
-   "statusText": "접수중",
+   "statusText": "대기접수",
    "url": "https://www.unilib.dobong.kr/edusat/view.do?edu_idx=6368",
    "image": null,
    "description": "북스타트 후속활동 프로그램은 부모와 아이 동반 프로그램 입니다.",
@@ -630,10 +639,10 @@ window.KIDS_DATA = {
    "applyEnd": "2026-12-17",
    "applyMethod": "선착순",
    "capacity": 15,
-   "applied": 0,
+   "applied": 23,
    "fee": 0,
    "feeText": "무료",
-   "statusText": "접수준비",
+   "statusText": "접수마감",
    "url": "https://www.unilib.dobong.kr/edusat/view.do?edu_idx=6377",
    "image": null,
    "description": null,
@@ -730,34 +739,6 @@ window.KIDS_DATA = {
    "firstSeen": null
   },
   {
-   "id": "unilib-29ltvr",
-   "org": "unilib",
-   "title": "글로벌 문화탐험대 아프리카 편(일요일) 강연, 공연",
-   "facility": "학마을도서관",
-   "category": "독서문화프로그램",
-   "target": "성인, 어린이, 가족단위 누구나",
-   "ageTags": [
-    "family"
-   ],
-   "programStart": "2026-12-06",
-   "programEnd": "2026-12-06",
-   "schedule": "14:00~17:00 (일 요일)",
-   "sessions": null,
-   "applyStart": "2026-11-21",
-   "applyEnd": "2026-12-04",
-   "applyMethod": "선착순",
-   "capacity": 20,
-   "applied": 18,
-   "fee": 0,
-   "feeText": "무료",
-   "statusText": "접수중",
-   "url": "https://www.unilib.dobong.kr/edusat/view.do?edu_idx=6351",
-   "image": null,
-   "description": "발레로 시작해 현대무용을 전공하던 저자가 틀을 깨고 도전하는 과정을 소개합니다. '하나의 아프리카'라는 편견을 깨고 거대한 아프리카의 다양성을 자각하며 시행착오를 극복하는 과정을 소개합니다. 아프리카 전통춤이 무대에서 보여주는 화려한 기술이 전부가 아니라 살아있는 문화임을 인문학적인 시선으로 풀이합니다. 저자의 배우자이자 젬베 마스터인 코나테 이브라힘의 보조로 몰임감을 극대화 합니다.",
-   "area": "방학동",
-   "firstSeen": "2026-11-23"
-  },
-  {
    "id": "unilib-w8odao",
    "org": "unilib",
    "title": "[북스타트] 후속 프로그램 (산타는 어떻게 굴뚝을 내려갈까)",
@@ -785,6 +766,35 @@ window.KIDS_DATA = {
    "description": "이야기 선생님과 <산타는 굴뚝을 어떻게 내려갈까>을 함께 읽고, <성탄장식 가랜드 만들기> 놀이를 함께 해요!",
    "area": "방학동",
    "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "unilib-104p408",
+   "org": "unilib",
+   "title": "[북스타트] 북스타트 후속활동 <우리 아기 그림책 놀이>",
+   "facility": "도봉기적의도서관",
+   "category": "독서문화프로그램",
+   "target": "미취학 어린이(+보호자)",
+   "ageTags": [
+    "preschool",
+    "family"
+   ],
+   "programStart": "2026-12-24",
+   "programEnd": "2026-12-24",
+   "schedule": "16:30~17:30 (목 요일)",
+   "sessions": null,
+   "applyStart": "2026-12-09",
+   "applyEnd": "2026-12-24",
+   "applyMethod": "선착순",
+   "capacity": 8,
+   "applied": 0,
+   "fee": 0,
+   "feeText": "무료",
+   "statusText": "접수준비",
+   "url": "https://www.unilib.dobong.kr/edusat/view.do?edu_idx=6383",
+   "image": null,
+   "description": "이야기 선생님과 함께 그림책을 읽고 후속활동을 해요",
+   "area": "도봉동",
+   "firstSeen": "2026-12-07"
   },
   {
    "id": "unilib-xwlzgi",
@@ -862,10 +872,10 @@ window.KIDS_DATA = {
    "applyEnd": "2026-12-11",
    "applyMethod": "선착순",
    "capacity": 16,
-   "applied": 21,
+   "applied": 20,
    "fee": 0,
    "feeText": "무료",
-   "statusText": "접수마감",
+   "statusText": "대기접수",
    "url": "https://www.unilib.dobong.kr/edusat/view.do?edu_idx=6361",
    "image": null,
    "description": "만들고, 탐구하고, 상상하는 수리과학 창의융합 프로그램입니다. 다양한 도형을 탐구하고, 4D 프레임 교구를 활용하여 입체 축구공을 만들어보아요!",
@@ -977,7 +987,7 @@ window.KIDS_DATA = {
    "applyEnd": "2026-12-08",
    "applyMethod": "선착순",
    "capacity": 6,
-   "applied": 10,
+   "applied": 12,
    "fee": 0,
    "feeText": "무료",
    "statusText": "대기접수",
@@ -990,7 +1000,7 @@ window.KIDS_DATA = {
   {
    "id": "unilib-wsnkom",
    "org": "unilib",
-   "title": "[상설 프로그램] 색깔로 그림이 쑥쑥 <12월 주제 - 가을과 겨울 사이>",
+   "title": "[상설 프로그램] 색깔로 그림이 쑥쑥 <12월 주제 - 신나는 겨울 놀이터>",
    "facility": "원당마을한옥도서관",
    "category": "독서문화프로그램",
    "target": "어린이",
@@ -1006,7 +1016,7 @@ window.KIDS_DATA = {
    "applied": null,
    "fee": 0,
    "feeText": "무료",
-   "statusText": "방문접수",
+   "statusText": "접수중",
    "url": "https://www.unilib.dobong.kr/edusat/view.do?edu_idx=6367",
    "image": null,
    "description": "눈 내리는 겨울, 신나는 겨울 놀이터를 그림으로 만나봐요! 도안 위를 자유롭게 색칠하고, 나만의 겨울 그림도 그려보며 즐거운 겨울 풍경을 완성해 보는 시간이에요~ 알록달록 색을 입혀 겨울 풍경을 표현하고 나만의 상상력을 더해 특별한 그림을 만들어 보세요! 도서관에서 자유롭게 참여해 보아요~ :) ~도서관 운영 중 상시 참여 가능한 프로그램 입니다~",
@@ -1032,7 +1042,7 @@ window.KIDS_DATA = {
    "applyEnd": "2026-12-10",
    "applyMethod": "선착순",
    "capacity": 15,
-   "applied": 10,
+   "applied": 11,
    "fee": 0,
    "feeText": "무료",
    "statusText": "접수중",
@@ -1063,7 +1073,7 @@ window.KIDS_DATA = {
    "applied": 20,
    "fee": 0,
    "feeText": "무료",
-   "statusText": "접수마감",
+   "statusText": "기간종료",
    "url": "https://www.unilib.dobong.kr/edusat/view.do?edu_idx=6347",
    "image": null,
    "description": "문화가 있는 날, 한옥도서관에서 전래동화 인형극 「곰돌이의 크리스마스 선물」을 진행합니다~! 설렘 가득한 크리스마스, 곰돌이에게 찾아온 특별한 선물! 곰돌이와 친구들이 함께하는 따뜻한 크리스마스 이야기를 생동감 넘치는 인형극으로 만나보세요. 아이들의 상상력과 감성을 키우고, 크리스마스에 담긴 나눔과 사랑의 소중함을 자연스럽게 느껴볼 수 있는 시간이 될 거예요~~ 여러분, 신나는 전래동화 인형극 보러 원당마을한옥도서관으로 놀러오세요!",
@@ -1089,7 +1099,7 @@ window.KIDS_DATA = {
    "applyEnd": "2026-12-23",
    "applyMethod": "선착순",
    "capacity": 8,
-   "applied": 10,
+   "applied": 13,
    "fee": 0,
    "feeText": "무료",
    "statusText": "대기접수",
@@ -1219,6 +1229,35 @@ window.KIDS_DATA = {
    "firstSeen": "2026-11-19"
   },
   {
+   "id": "yeyak-1clw9fg",
+   "org": "yeyak",
+   "title": "서울시립 사진미술관 : 작가와의 대화 vol.1",
+   "facility": "서울시립 사진미술관",
+   "category": "문화체험 > 문화행사",
+   "target": "제한없음(어린이 수업 제외)",
+   "ageTags": [
+    "elem-low",
+    "elem-high"
+   ],
+   "programStart": "2026-12-19",
+   "programEnd": "2026-12-19",
+   "schedule": null,
+   "sessions": null,
+   "applyStart": "2026-12-07",
+   "applyEnd": "2026-12-17",
+   "applyMethod": "온라인 예약 (서울시 공공서비스예약) · 12/07 15:00부터",
+   "capacity": null,
+   "applied": null,
+   "fee": 0,
+   "feeText": "무료",
+   "statusText": "안내중",
+   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261206100117685551",
+   "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796518877415H5QG8ML4TLJPWKKZKXO9O6MFT",
+   "description": "전시 연계 프로그램 〈사진의 이웃들〉 〈사진의 이웃들〉은 서울시립 사진미술관《눈을 감으면》의 전시 연계 프로그램으로 사진 곁에 있는 이웃 분야의 언어를 교차하며 생각해 보는 자리입니다. 작가의 작업 세계를 가로지르는 방법론을 연구자와 마주 앉아 함께 읽어 나갑니다. 사진과 사진이 바꿔 온 이웃 세계를 바라볼 때, 무엇이 새롭게 보일까요? 참여 작가와 각 분야의 이야기를 함께 듣는〈작가와의 대화〉, 천문학과 매체미학의 시선으로 전시의 물음을 넓혀 보는 강연〈전문가의 렌즈〉, 산과 밤하늘의 풍경을 촬영하는 기법과, 작은 구멍 하나로 직…",
+   "area": "창동",
+   "firstSeen": "2026-12-07"
+  },
+  {
    "id": "yeyak-19a88lf",
    "org": "yeyak",
    "title": "서울형 키즈카페 도봉구 쌍문2동점(쌍문별 탐험대)",
@@ -1228,11 +1267,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-06",
+   "programStart": "2026-12-07",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-06",
+   "applyStart": "2026-12-07",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1256,11 +1295,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-06",
+   "programStart": "2026-12-07",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-06",
+   "applyStart": "2026-12-07",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1284,11 +1323,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-06",
+   "programStart": "2026-12-07",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-06",
+   "applyStart": "2026-12-07",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1312,11 +1351,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-06",
+   "programStart": "2026-12-07",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-06",
+   "applyStart": "2026-12-07",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1340,11 +1379,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-06",
+   "programStart": "2026-12-07",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-06",
+   "applyStart": "2026-12-07",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1368,11 +1407,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-06",
+   "programStart": "2026-12-07",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-06",
+   "applyStart": "2026-12-07",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1396,11 +1435,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-06",
+   "programStart": "2026-12-07",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-06",
+   "applyStart": "2026-12-07",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1424,11 +1463,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-06",
+   "programStart": "2026-12-07",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-06",
+   "applyStart": "2026-12-07",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,

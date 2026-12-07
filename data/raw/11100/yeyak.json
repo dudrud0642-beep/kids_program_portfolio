@@ -3,7 +3,7 @@
  "sourceName": "서울시 공공서비스예약 (도봉구)",
  "sourceUrl": "https://yeyak.seoul.go.kr",
  "listUrl": "https://data.seoul.go.kr/dataList/OA-20497/S/1/datasetView.do",
- "collectedAt": "2026-12-06",
+ "collectedAt": "2026-12-07",
  "howToCollect": "scripts/collect-seoul-api.js(서울 열린데이터광장 공공서비스예약 정보 API) → scripts/build-regions.js가 도봉구 몫만 이 파일로 씀. 장소의 동은 장소 좌표로 찾음.",
  "facilities": [
   {
@@ -29,6 +29,14 @@
    "url": null,
    "lat": 37.65961,
    "lng": 127.02972
+  },
+  {
+   "name": "서울시립 사진미술관",
+   "address": null,
+   "area": "창동",
+   "url": null,
+   "lat": 37.655322,
+   "lng": 127.049004
   },
   {
    "name": "서울특별시 도봉구 노해로 227 (쌍문동)",
@@ -208,6 +216,31 @@
    "description": null
   },
   {
+   "title": "서울시립 사진미술관 : 작가와의 대화 vol.1",
+   "facility": "서울시립 사진미술관",
+   "category": "문화체험 > 문화행사",
+   "target": "제한없음(어린이 수업 제외)",
+   "ageTags": [
+    "elem-low",
+    "elem-high"
+   ],
+   "programStart": "2026-12-19",
+   "programEnd": "2026-12-19",
+   "schedule": null,
+   "sessions": null,
+   "applyStart": "2026-12-07",
+   "applyEnd": "2026-12-17",
+   "applyMethod": "온라인 예약 (서울시 공공서비스예약) · 12/07 15:00부터",
+   "capacity": null,
+   "applied": null,
+   "fee": 0,
+   "feeText": "무료",
+   "statusText": "안내중",
+   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261206100117685551",
+   "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796518877415H5QG8ML4TLJPWKKZKXO9O6MFT",
+   "description": "전시 연계 프로그램 〈사진의 이웃들〉 〈사진의 이웃들〉은 서울시립 사진미술관《눈을 감으면》의 전시 연계 프로그램으로 사진 곁에 있는 이웃 분야의 언어를 교차하며 생각해 보는 자리입니다. 작가의 작업 세계를 가로지르는 방법론을 연구자와 마주 앉아 함께 읽어 나갑니다. 사진과 사진이 바꿔 온 이웃 세계를 바라볼 때, 무엇이 새롭게 보일까요? 참여 작가와 각 분야의 이야기를 함께 듣는〈작가와의 대화〉, 천문학과 매체미학의 시선으로 전시의 물음을 넓혀 보는 강연〈전문가의 렌즈〉, 산과 밤하늘의 풍경을 촬영하는 기법과, 작은 구멍 하나로 직…"
+  },
+  {
    "title": "서울형 키즈카페 도봉구 쌍문2동점(쌍문별 탐험대)",
    "facility": "서울특별시 도봉구 노해로 227 (쌍문동)",
    "category": "문화체험 > 서울형키즈카페",
@@ -215,11 +248,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-06",
+   "programStart": "2026-12-07",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-06",
+   "applyStart": "2026-12-07",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -239,11 +272,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-06",
+   "programStart": "2026-12-07",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-06",
+   "applyStart": "2026-12-07",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -263,11 +296,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-06",
+   "programStart": "2026-12-07",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-06",
+   "applyStart": "2026-12-07",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -287,11 +320,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-06",
+   "programStart": "2026-12-07",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-06",
+   "applyStart": "2026-12-07",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -311,11 +344,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-06",
+   "programStart": "2026-12-07",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-06",
+   "applyStart": "2026-12-07",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -335,11 +368,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-06",
+   "programStart": "2026-12-07",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-06",
+   "applyStart": "2026-12-07",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -359,11 +392,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-06",
+   "programStart": "2026-12-07",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-06",
+   "applyStart": "2026-12-07",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -383,11 +416,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-06",
+   "programStart": "2026-12-07",
    "programEnd": "2026-12-14",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-06",
+   "applyStart": "2026-12-07",
    "applyEnd": "2026-12-14",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
