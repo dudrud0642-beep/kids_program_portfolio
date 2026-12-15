@@ -1,7 +1,7 @@
 /* 자동 생성: scripts/build-data.js — 직접 고치지 말고 data/raw/의 수집 결과를 고친 뒤 다시 실행하세요 */
 window.KIDS_DATA = {
  "region": "도봉구",
- "collectedAt": "2026-12-14",
+ "collectedAt": "2026-12-16",
  "types": [
   {
    "key": "library",
@@ -44,7 +44,7 @@ window.KIDS_DATA = {
    "note": null,
    "method": "public",
    "statusKey": "seoul-api",
-   "collectedAt": "2026-12-14"
+   "collectedAt": "2026-12-16"
   },
   {
    "key": "childcare",
@@ -1123,36 +1123,6 @@ window.KIDS_DATA = {
    "firstSeen": "2026-11-19"
   },
   {
-   "id": "yeyak-kov05f",
-   "org": "yeyak",
-   "title": "(도봉구) 발바닥공원 힐링센터 원예치유 프로그램(성인)",
-   "facility": "발바닥공원 힐링센터",
-   "category": "문화체험 > 산림여가",
-   "target": "성인(19세이상(유아동반X))",
-   "ageTags": [
-    "preschool",
-    "elem-low",
-    "elem-high"
-   ],
-   "programStart": "2026-12-01",
-   "programEnd": "2026-12-15",
-   "schedule": "13:30~15:00",
-   "sessions": null,
-   "applyStart": "2026-11-20",
-   "applyEnd": "2026-12-11",
-   "applyMethod": "온라인 예약 (서울시 공공서비스예약) · 11/20 17:00부터",
-   "capacity": null,
-   "applied": null,
-   "fee": 0,
-   "feeText": "무료",
-   "statusText": "접수종료",
-   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261118175458450011",
-   "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794992154871HY5W6GAJXXWYID489Q9W7PGWC",
-   "description": null,
-   "area": "방학동",
-   "firstSeen": "2026-11-19"
-  },
-  {
    "id": "yeyak-1clw9fg",
    "org": "yeyak",
    "title": "서울시립 사진미술관 : 작가와의 대화 vol.1",
@@ -1191,12 +1161,12 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-14",
-   "programEnd": "2026-12-21",
+   "programStart": "2026-12-15",
+   "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-14",
-   "applyEnd": "2026-12-21",
+   "applyStart": "2026-12-15",
+   "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
    "applied": null,
@@ -1219,12 +1189,12 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-14",
-   "programEnd": "2026-12-21",
+   "programStart": "2026-12-15",
+   "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-14",
-   "applyEnd": "2026-12-21",
+   "applyStart": "2026-12-15",
+   "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
    "applied": null,
@@ -1247,12 +1217,12 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-14",
-   "programEnd": "2026-12-21",
+   "programStart": "2026-12-15",
+   "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-14",
-   "applyEnd": "2026-12-21",
+   "applyStart": "2026-12-15",
+   "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
    "applied": null,
@@ -1275,12 +1245,12 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-14",
-   "programEnd": "2026-12-21",
+   "programStart": "2026-12-15",
+   "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-14",
-   "applyEnd": "2026-12-21",
+   "applyStart": "2026-12-15",
+   "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
    "applied": null,
@@ -1303,12 +1273,12 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-14",
-   "programEnd": "2026-12-21",
+   "programStart": "2026-12-15",
+   "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-14",
-   "applyEnd": "2026-12-21",
+   "applyStart": "2026-12-15",
+   "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
    "applied": null,
@@ -1331,12 +1301,12 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-14",
-   "programEnd": "2026-12-21",
+   "programStart": "2026-12-15",
+   "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-14",
-   "applyEnd": "2026-12-21",
+   "applyStart": "2026-12-15",
+   "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
    "applied": null,
@@ -1359,12 +1329,12 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-14",
-   "programEnd": "2026-12-21",
+   "programStart": "2026-12-15",
+   "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-14",
-   "applyEnd": "2026-12-21",
+   "applyStart": "2026-12-15",
+   "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
    "applied": null,
@@ -1387,12 +1357,12 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-14",
-   "programEnd": "2026-12-21",
+   "programStart": "2026-12-15",
+   "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-14",
-   "applyEnd": "2026-12-21",
+   "applyStart": "2026-12-15",
+   "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
    "applied": null,
@@ -1602,7 +1572,7 @@ window.KIDS_DATA = {
    "applied": null,
    "fee": null,
    "feeText": "유료",
-   "statusText": "안내중",
+   "statusText": "예약마감",
    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261213101452218833",
    "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1797125452523EV786I4AIC6QMO5ODZWK2PR02",
    "description": "가족과 함께하는 주말 일일교육프로그램 ☁️ 라임 위.크.앤.드. ☁️ (We Create robot And Dream) 서울로봇인공지능과학관 , RAIM 에서 초대장 이 도착했습니다📨 🎉여러분을 주말가족교육프로그램 '라임 위.크.앤.드. ' 에 초대합니다!🎉 🪄 가족 과 함께 주말 을 라임에서 신나게 보내볼까요?🏃 ♂️✨ 지금 바로 신청하러 GoGo~~🏃 ♂️ ➡️🏃 ➡️🏃 ♀️ ➡️ 💙접 수 : 26. 12. 15. 10:00 ~ 서울시공공서비스예약 * 미성년 참여자의 이름 과 나이(또는 학년) 를 꼭 적어주세요.…",
@@ -1632,7 +1602,7 @@ window.KIDS_DATA = {
    "applied": null,
    "fee": null,
    "feeText": "유료",
-   "statusText": "안내중",
+   "statusText": "예약마감",
    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261213153852831522",
    "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17971440484150G6WRO4LGB2RMFRQ0IO6NIPZY",
    "description": "가족과 함께하는 주말 일일교육프로그램 ☁️ 라임 위.크.앤.드. ☁️ (We Create robot And Dream) 서울로봇인공지능과학관 , RAIM 에서 초대장 이 도착했습니다📨 🎉여러분을 주말가족교육프로그램 '라임 위.크.앤.드. ' 에 초대합니다!🎉 🪄 가족 과 함께 주말 을 라임에서 신나게 보내볼까요?🏃 ♂️✨ 지금 바로 신청하러 GoGo~~🏃 ♂️ ➡️🏃 ➡️🏃 ♀️ ➡️ 💙접 수 : 26. 12. 15. 10:00 ~ 서울시공공서비스예약 * 미성년 참여자의 이름 과 나이(또는 학년) 를 꼭 적어주세요.…",
@@ -1661,7 +1631,7 @@ window.KIDS_DATA = {
    "applied": null,
    "fee": null,
    "feeText": "유료",
-   "statusText": "안내중",
+   "statusText": "예약마감",
    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261213162331451982",
    "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17971471354311QWV7WFMTQBL4FNF5LKQKKQCV",
    "description": "🏫주말 일일 교육프로그램🎉 생각의 불을 켜는 시간 💡 라임:ON(RAIM:ON) 🤖로봇을 직접 조작하며 , 🔬과학의 원리와 창의력 을 자연스럽게 배워보아요! 📖 과학이 처음인 친구들도, 로봇이 궁금한 친구들도 일요일 오전 '라임:ON'🚀에서 만나요!🎟️ 🪄접수 : 26. 12. 15. 11:00~ 서울시공공서비스예약 접수시작 *참여자의 이름과 나이를 꼭 적어주세요.* ㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ 🧑 🚀대상 : 초등학교 1학년 ~ 6학년 ※ 현재 학년 기준으로 참여 가능합니다 …",
