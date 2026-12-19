@@ -1,7 +1,7 @@
 /* 자동 생성: scripts/build-data.js — 직접 고치지 말고 data/raw/의 수집 결과를 고친 뒤 다시 실행하세요 */
 window.KIDS_DATA = {
  "region": "도봉구",
- "collectedAt": "2026-12-18",
+ "collectedAt": "2026-12-19",
  "types": [
   {
    "key": "library",
@@ -44,7 +44,7 @@ window.KIDS_DATA = {
    "note": null,
    "method": "public",
    "statusKey": "seoul-api",
-   "collectedAt": "2026-12-18"
+   "collectedAt": "2026-12-19"
   },
   {
    "key": "childcare",
@@ -1172,7 +1172,7 @@ window.KIDS_DATA = {
    "applied": null,
    "fee": 0,
    "feeText": "무료",
-   "statusText": "접수중",
+   "statusText": "예약마감",
    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261118174230321375",
    "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794991374036I18WNCVZ8KJIHIX0YRPFS5JJB",
    "description": null,
@@ -1218,11 +1218,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-18",
+   "programStart": "2026-12-19",
    "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-18",
+   "applyStart": "2026-12-19",
    "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1246,11 +1246,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-18",
+   "programStart": "2026-12-19",
    "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-18",
+   "applyStart": "2026-12-19",
    "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1274,11 +1274,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-18",
+   "programStart": "2026-12-19",
    "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-18",
+   "applyStart": "2026-12-19",
    "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1302,11 +1302,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-18",
+   "programStart": "2026-12-19",
    "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-18",
+   "applyStart": "2026-12-19",
    "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1330,11 +1330,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-18",
+   "programStart": "2026-12-19",
    "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-18",
+   "applyStart": "2026-12-19",
    "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1358,11 +1358,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-18",
+   "programStart": "2026-12-19",
    "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-18",
+   "applyStart": "2026-12-19",
    "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1386,11 +1386,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-18",
+   "programStart": "2026-12-19",
    "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-18",
+   "applyStart": "2026-12-19",
    "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1414,11 +1414,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-18",
+   "programStart": "2026-12-19",
    "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-18",
+   "applyStart": "2026-12-19",
    "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1455,7 +1455,7 @@ window.KIDS_DATA = {
    "applied": null,
    "fee": null,
    "feeText": "유료",
-   "statusText": "접수중",
+   "statusText": "예약마감",
    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261027140829265399",
    "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17930781999785J7WJET12KYRUUA07S4SJ1UIC",
    "description": "과학관에서 만나는 겨울 창작프로그램 라임 워크숍 ❄️ WINTER GIFT 🎁 (RAIM WORKSHOP) 🤖 서울로봇인공지능과학관(a.k.a. RAIM) 에서 🪄 겨울 을 맞아 특별한 워크숍 🪄 이 열립니다! 이번 겨울에는 목소리를 알아듣는 음성인식 로봇펫 을 직접 만들고 인공지능 기술을 체험해 보고, 생성형 AI로 나만의 겨울 풍경을 디자인해 프리즘을 활용한 홀로그램 큐브 도 만들어 봅니다. 가족과 함께 상상력을 펼치고 나만의 작품을 완성해 보세요! 특별한 겨울 선물이 될 거예요. 🎁 💡 잠깐! 신청 전 확인해 주세요…",
