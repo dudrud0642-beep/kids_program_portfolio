@@ -1,7 +1,7 @@
 /* 자동 생성: scripts/build-data.js — 직접 고치지 말고 data/raw/의 수집 결과를 고친 뒤 다시 실행하세요 */
 window.KIDS_DATA = {
  "region": "도봉구",
- "collectedAt": "2026-12-20",
+ "collectedAt": "2026-12-21",
  "types": [
   {
    "key": "library",
@@ -22,7 +22,7 @@ window.KIDS_DATA = {
    "note": null,
    "method": "crawl",
    "statusKey": "11100/unilib",
-   "collectedAt": "2026-12-17"
+   "collectedAt": "2026-12-21"
   },
   {
    "key": "dbfac",
@@ -33,7 +33,7 @@ window.KIDS_DATA = {
    "note": null,
    "method": "crawl",
    "statusKey": "11100/dbfac",
-   "collectedAt": "2026-12-17"
+   "collectedAt": "2026-12-21"
   },
   {
    "key": "yeyak",
@@ -44,7 +44,7 @@ window.KIDS_DATA = {
    "note": null,
    "method": "public",
    "statusKey": "seoul-api",
-   "collectedAt": "2026-12-20"
+   "collectedAt": "2026-12-21"
   },
   {
    "key": "childcare",
@@ -132,7 +132,7 @@ window.KIDS_DATA = {
    "note": null,
    "method": "crawl",
    "statusKey": "11100/dooly",
-   "collectedAt": "2026-12-17"
+   "collectedAt": "2026-12-21"
   }
  ],
  "facilities": [
@@ -526,10 +526,10 @@ window.KIDS_DATA = {
    "applyEnd": "2027-01-06",
    "applyMethod": "선착순",
    "capacity": 15,
-   "applied": 21,
+   "applied": 22,
    "fee": 0,
    "feeText": "무료",
-   "statusText": "대기접수",
+   "statusText": "접수마감",
    "url": "https://www.unilib.dobong.kr/edusat/view.do?edu_idx=6389",
    "image": null,
    "description": "독서, 관측, 체험활동을 진행합니다.",
@@ -554,7 +554,7 @@ window.KIDS_DATA = {
    "applyEnd": "2026-12-23",
    "applyMethod": "선착순",
    "capacity": 10,
-   "applied": 11,
+   "applied": 13,
    "fee": 0,
    "feeText": "무료",
    "statusText": "대기접수",
@@ -585,7 +585,7 @@ window.KIDS_DATA = {
    "applied": 40,
    "fee": 0,
    "feeText": "무료",
-   "statusText": "접수마감",
+   "statusText": "기간종료",
    "url": "https://www.unilib.dobong.kr/edusat/view.do?edu_idx=6358",
    "image": null,
    "description": "겨울밤 은은한 LED 캔들 조명 아래 바이올린, 첼로, 피아노의 아름다운 선율을 중심으로 클래식 음악과 크리스마스 캐럴을 감상하며 일상의 빠른 리듬에서 벗어나 음악과 함께 잠시 쉬어가는 시간, 스토리 텔링과 관객참여를 통해 크리스마스의 기쁨과 사랑을 모든 세대가 음악으로 교감하는 특별한 문화예술 공연",
@@ -619,38 +619,6 @@ window.KIDS_DATA = {
    "description": null,
    "area": "창동",
    "firstSeen": "2026-10-19"
-  },
-  {
-   "id": "unilib-1wv2jr9",
-   "org": "unilib",
-   "title": "[도봉아이나라도서관 2026년 송년 특별행사] 크리스마스 어린이 인형극",
-   "facility": "도봉아이나라도서관",
-   "category": "독서문화프로그램",
-   "target": "영유아 이상 누구나(개인 또는 가족 단위)",
-   "ageTags": [
-    "infant",
-    "preschool",
-    "elem-low",
-    "elem-high",
-    "family"
-   ],
-   "programStart": "2026-12-20",
-   "programEnd": "2026-12-20",
-   "schedule": "14:00~15:00 (일 요일)",
-   "sessions": null,
-   "applyStart": "2026-12-02",
-   "applyEnd": "2026-12-09",
-   "applyMethod": "선착순",
-   "capacity": 35,
-   "applied": 45,
-   "fee": 0,
-   "feeText": "무료",
-   "statusText": "기간종료",
-   "url": "https://www.unilib.dobong.kr/edusat/view.do?edu_idx=6375",
-   "image": null,
-   "description": "도봉아이나라도서관에서 송년 특별행사로 크리스마스 공연을 준비했습니다. 복화술 공연과 인형극으로 특별한 연말을 즐겨보세요!",
-   "area": "창동",
-   "firstSeen": "2026-11-30"
   },
   {
    "id": "unilib-eienkn",
@@ -827,34 +795,6 @@ window.KIDS_DATA = {
    "firstSeen": "2026-11-30"
   },
   {
-   "id": "unilib-y6ll5h",
-   "org": "unilib",
-   "title": "[겨울방학] 4D 프레임, 수리과학으로 여는 세상(1~3학년)",
-   "facility": "도봉기적의도서관",
-   "category": "독서문화프로그램",
-   "target": "초등 1~3학년",
-   "ageTags": [
-    "elem-low"
-   ],
-   "programStart": "2026-12-20",
-   "programEnd": "2026-12-20",
-   "schedule": "14:00~15:30 (일 요일)",
-   "sessions": null,
-   "applyStart": "2026-11-30",
-   "applyEnd": "2026-12-18",
-   "applyMethod": "선착순",
-   "capacity": 16,
-   "applied": 19,
-   "fee": 0,
-   "feeText": "무료",
-   "statusText": "대기접수",
-   "url": "https://www.unilib.dobong.kr/edusat/view.do?edu_idx=6362",
-   "image": null,
-   "description": "만들고, 탐구하고, 상상하는 수리과학 창의융합 프로그램입니다. 회전운동의 원리를 탐구하고, 4D 프레임 교구를 활용하여 대괌란차를 만들어보아요!",
-   "area": "도봉동",
-   "firstSeen": "2026-11-30"
-  },
-  {
    "id": "unilib-x2n6dl",
    "org": "unilib",
    "title": "[북스타트 후속프로그램] 산타 할아버지 질문 있어요!:크리스마스 양말 만들기 (12/24)",
@@ -956,10 +896,10 @@ window.KIDS_DATA = {
    "applyEnd": "2027-01-04",
    "applyMethod": "선착순",
    "capacity": 7,
-   "applied": 4,
+   "applied": 7,
    "fee": 0,
    "feeText": "무료",
-   "statusText": "접수중",
+   "statusText": "대기접수",
    "url": "https://www.unilib.dobong.kr/edusat/view.do?edu_idx=6384",
    "image": null,
    "description": "그림책을 통해 초등학교 생활을 미리 만나고, 학교생활에 대한 이해와 적응력을 높이는 겨울방학 독서문화프로그램입니다.",
@@ -1078,7 +1018,7 @@ window.KIDS_DATA = {
    "applied": null,
    "fee": 0,
    "feeText": "무료",
-   "statusText": "안내중",
+   "statusText": "예약마감",
    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261218181950099955",
    "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1797585646444YFX8TDYUK1RGMBPD96ZZYNJCN",
    "description": null,
@@ -1108,7 +1048,7 @@ window.KIDS_DATA = {
    "applied": null,
    "fee": 0,
    "feeText": "무료",
-   "statusText": "안내중",
+   "statusText": "예약마감",
    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261218182823242152",
    "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1797586144629DVPZN6JTRN5QHT65RUIDZE5XE",
    "description": null,
@@ -1125,11 +1065,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-20",
+   "programStart": "2026-12-21",
    "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-20",
+   "applyStart": "2026-12-21",
    "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1153,11 +1093,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-20",
+   "programStart": "2026-12-21",
    "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-20",
+   "applyStart": "2026-12-21",
    "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1181,11 +1121,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-20",
+   "programStart": "2026-12-21",
    "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-20",
+   "applyStart": "2026-12-21",
    "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1209,11 +1149,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-20",
+   "programStart": "2026-12-21",
    "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-20",
+   "applyStart": "2026-12-21",
    "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1237,11 +1177,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-20",
+   "programStart": "2026-12-21",
    "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-20",
+   "applyStart": "2026-12-21",
    "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1265,11 +1205,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-20",
+   "programStart": "2026-12-21",
    "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-20",
+   "applyStart": "2026-12-21",
    "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1293,11 +1233,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-20",
+   "programStart": "2026-12-21",
    "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-20",
+   "applyStart": "2026-12-21",
    "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1321,11 +1261,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-20",
+   "programStart": "2026-12-21",
    "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-20",
+   "applyStart": "2026-12-21",
    "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1338,36 +1278,6 @@ window.KIDS_DATA = {
    "description": null,
    "area": "쌍문동",
    "firstSeen": null
-  },
-  {
-   "id": "yeyak-1kgludx",
-   "org": "yeyak",
-   "title": "[주말가족/라임워크숍] 윈터기프트",
-   "facility": "서울로봇인공지능과학관",
-   "category": "교육강좌 > 자연/과학",
-   "target": "가족(초등학생 이상 가족 동반)",
-   "ageTags": [
-    "elem-low",
-    "elem-high",
-    "family"
-   ],
-   "programStart": "2026-10-27",
-   "programEnd": "2026-12-20",
-   "schedule": "토·일요일 14:00~17:00",
-   "sessions": null,
-   "applyStart": "2026-10-27",
-   "applyEnd": "2026-12-19",
-   "applyMethod": "온라인 예약 (서울시 공공서비스예약) · 10/27 17:00부터",
-   "capacity": null,
-   "applied": null,
-   "fee": null,
-   "feeText": "유료",
-   "statusText": "접수종료",
-   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261027140829265399",
-   "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17930781999785J7WJET12KYRUUA07S4SJ1UIC",
-   "description": "과학관에서 만나는 겨울 창작프로그램 라임 워크숍 ❄️ WINTER GIFT 🎁 (RAIM WORKSHOP) 🤖 서울로봇인공지능과학관(a.k.a. RAIM) 에서 🪄 겨울 을 맞아 특별한 워크숍 🪄 이 열립니다! 이번 겨울에는 목소리를 알아듣는 음성인식 로봇펫 을 직접 만들고 인공지능 기술을 체험해 보고, 생성형 AI로 나만의 겨울 풍경을 디자인해 프리즘을 활용한 홀로그램 큐브 도 만들어 봅니다. 가족과 함께 상상력을 펼치고 나만의 작품을 완성해 보세요! 특별한 겨울 선물이 될 거예요. 🎁 💡 잠깐! 신청 전 확인해 주세요…",
-   "area": "창동",
-   "firstSeen": "2026-10-28"
   },
   {
    "id": "yeyak-bi5tqx",

@@ -3,7 +3,7 @@
  "sourceName": "서울시 공공서비스예약 (도봉구)",
  "sourceUrl": "https://yeyak.seoul.go.kr",
  "listUrl": "https://data.seoul.go.kr/dataList/OA-20497/S/1/datasetView.do",
- "collectedAt": "2026-12-20",
+ "collectedAt": "2026-12-21",
  "howToCollect": "scripts/collect-seoul-api.js(서울 열린데이터광장 공공서비스예약 정보 API) → scripts/build-regions.js가 도봉구 몫만 이 파일로 씀. 장소의 동은 장소 좌표로 찾음.",
  "facilities": [
   {
@@ -202,7 +202,7 @@
    "applied": null,
    "fee": 0,
    "feeText": "무료",
-   "statusText": "안내중",
+   "statusText": "예약마감",
    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261218181950099955",
    "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1797585646444YFX8TDYUK1RGMBPD96ZZYNJCN",
    "description": null
@@ -228,7 +228,7 @@
    "applied": null,
    "fee": 0,
    "feeText": "무료",
-   "statusText": "안내중",
+   "statusText": "예약마감",
    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261218182823242152",
    "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1797586144629DVPZN6JTRN5QHT65RUIDZE5XE",
    "description": null
@@ -241,11 +241,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-20",
+   "programStart": "2026-12-21",
    "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-20",
+   "applyStart": "2026-12-21",
    "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -265,11 +265,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-20",
+   "programStart": "2026-12-21",
    "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-20",
+   "applyStart": "2026-12-21",
    "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -289,11 +289,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-20",
+   "programStart": "2026-12-21",
    "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-20",
+   "applyStart": "2026-12-21",
    "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -313,11 +313,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-20",
+   "programStart": "2026-12-21",
    "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-20",
+   "applyStart": "2026-12-21",
    "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -337,11 +337,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-20",
+   "programStart": "2026-12-21",
    "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-20",
+   "applyStart": "2026-12-21",
    "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -361,11 +361,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-20",
+   "programStart": "2026-12-21",
    "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-20",
+   "applyStart": "2026-12-21",
    "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -385,11 +385,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-20",
+   "programStart": "2026-12-21",
    "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-20",
+   "applyStart": "2026-12-21",
    "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -409,11 +409,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-20",
+   "programStart": "2026-12-21",
    "programEnd": "2026-12-28",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-20",
+   "applyStart": "2026-12-21",
    "applyEnd": "2026-12-28",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -424,32 +424,6 @@
    "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DB260801",
    "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/10/8/10fc9ca6-0f3e-4bfa-ab06-bda732054b76.jpg",
    "description": null
-  },
-  {
-   "title": "[주말가족/라임워크숍] 윈터기프트",
-   "facility": "서울로봇인공지능과학관",
-   "category": "교육강좌 > 자연/과학",
-   "target": "가족(초등학생 이상 가족 동반)",
-   "ageTags": [
-    "elem-low",
-    "elem-high",
-    "family"
-   ],
-   "programStart": "2026-10-27",
-   "programEnd": "2026-12-20",
-   "schedule": "토·일요일 14:00~17:00",
-   "sessions": null,
-   "applyStart": "2026-10-27",
-   "applyEnd": "2026-12-19",
-   "applyMethod": "온라인 예약 (서울시 공공서비스예약) · 10/27 17:00부터",
-   "capacity": null,
-   "applied": null,
-   "fee": null,
-   "feeText": "유료",
-   "statusText": "접수종료",
-   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261027140829265399",
-   "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17930781999785J7WJET12KYRUUA07S4SJ1UIC",
-   "description": "과학관에서 만나는 겨울 창작프로그램 라임 워크숍 ❄️ WINTER GIFT 🎁 (RAIM WORKSHOP) 🤖 서울로봇인공지능과학관(a.k.a. RAIM) 에서 🪄 겨울 을 맞아 특별한 워크숍 🪄 이 열립니다! 이번 겨울에는 목소리를 알아듣는 음성인식 로봇펫 을 직접 만들고 인공지능 기술을 체험해 보고, 생성형 AI로 나만의 겨울 풍경을 디자인해 프리즘을 활용한 홀로그램 큐브 도 만들어 봅니다. 가족과 함께 상상력을 펼치고 나만의 작품을 완성해 보세요! 특별한 겨울 선물이 될 거예요. 🎁 💡 잠깐! 신청 전 확인해 주세요…"
   },
   {
    "title": "[방학특강/ 초1-3] 라임 윈터스쿨 : 정크 메이킹반",
