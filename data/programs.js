@@ -1,7 +1,7 @@
 /* 자동 생성: scripts/build-data.js — 직접 고치지 말고 data/raw/의 수집 결과를 고친 뒤 다시 실행하세요 */
 window.KIDS_DATA = {
  "region": "도봉구",
- "collectedAt": "2026-12-21",
+ "collectedAt": "2026-12-22",
  "types": [
   {
    "key": "library",
@@ -44,7 +44,7 @@ window.KIDS_DATA = {
    "note": null,
    "method": "public",
    "statusKey": "seoul-api",
-   "collectedAt": "2026-12-21"
+   "collectedAt": "2026-12-22"
   },
   {
    "key": "childcare",
@@ -1065,12 +1065,12 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-21",
-   "programEnd": "2026-12-28",
+   "programStart": "2026-12-22",
+   "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-21",
-   "applyEnd": "2026-12-28",
+   "applyStart": "2026-12-22",
+   "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
    "applied": null,
@@ -1093,12 +1093,12 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-21",
-   "programEnd": "2026-12-28",
+   "programStart": "2026-12-22",
+   "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-21",
-   "applyEnd": "2026-12-28",
+   "applyStart": "2026-12-22",
+   "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
    "applied": null,
@@ -1121,12 +1121,12 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-21",
-   "programEnd": "2026-12-28",
+   "programStart": "2026-12-22",
+   "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-21",
-   "applyEnd": "2026-12-28",
+   "applyStart": "2026-12-22",
+   "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
    "applied": null,
@@ -1149,12 +1149,12 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-21",
-   "programEnd": "2026-12-28",
+   "programStart": "2026-12-22",
+   "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-21",
-   "applyEnd": "2026-12-28",
+   "applyStart": "2026-12-22",
+   "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
    "applied": null,
@@ -1177,12 +1177,12 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-21",
-   "programEnd": "2026-12-28",
+   "programStart": "2026-12-22",
+   "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-21",
-   "applyEnd": "2026-12-28",
+   "applyStart": "2026-12-22",
+   "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
    "applied": null,
@@ -1205,12 +1205,12 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-21",
-   "programEnd": "2026-12-28",
+   "programStart": "2026-12-22",
+   "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-21",
-   "applyEnd": "2026-12-28",
+   "applyStart": "2026-12-22",
+   "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
    "applied": null,
@@ -1233,12 +1233,12 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-21",
-   "programEnd": "2026-12-28",
+   "programStart": "2026-12-22",
+   "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-21",
-   "applyEnd": "2026-12-28",
+   "applyStart": "2026-12-22",
+   "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
    "applied": null,
@@ -1261,12 +1261,12 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-21",
-   "programEnd": "2026-12-28",
+   "programStart": "2026-12-22",
+   "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-21",
-   "applyEnd": "2026-12-28",
+   "applyStart": "2026-12-22",
+   "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
    "applied": null,
