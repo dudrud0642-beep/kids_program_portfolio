@@ -1,7 +1,7 @@
 /* 자동 생성: scripts/build-data.js — 직접 고치지 말고 data/raw/의 수집 결과를 고친 뒤 다시 실행하세요 */
 window.KIDS_DATA = {
  "region": "도봉구",
- "collectedAt": "2026-12-24",
+ "collectedAt": "2026-12-25",
  "types": [
   {
    "key": "library",
@@ -44,7 +44,7 @@ window.KIDS_DATA = {
    "note": null,
    "method": "public",
    "statusKey": "seoul-api",
-   "collectedAt": "2026-12-24"
+   "collectedAt": "2026-12-25"
   },
   {
    "key": "childcare",
@@ -537,34 +537,6 @@ window.KIDS_DATA = {
    "firstSeen": "2026-12-17"
   },
   {
-   "id": "unilib-11in4h3",
-   "org": "unilib",
-   "title": "[북스타트 후속활동 프로그램]<산타할아버지의 첫 크리스마스> (12/24)",
-   "facility": "도봉문화정보도서관",
-   "category": "독서문화프로그램",
-   "target": "36개월 이상 미취학 유아동",
-   "ageTags": [
-    "preschool"
-   ],
-   "programStart": "2026-12-24",
-   "programEnd": "2026-12-24",
-   "schedule": "16:30~17:20 (목 요일)",
-   "sessions": null,
-   "applyStart": "2026-12-14",
-   "applyEnd": "2026-12-23",
-   "applyMethod": "선착순",
-   "capacity": 10,
-   "applied": 12,
-   "fee": 0,
-   "feeText": "무료",
-   "statusText": "기간종료",
-   "url": "https://www.unilib.dobong.kr/edusat/view.do?edu_idx=6386",
-   "image": null,
-   "description": "북스타트 후속활동 프로그램은 부모와 아이 동반 프로그램 입니다.",
-   "area": "창동",
-   "firstSeen": "2026-12-14"
-  },
-  {
    "id": "unilib-1h34vhp",
    "org": "unilib",
    "title": "[문화교실] 2026년 4기 보드게임(초등 저학년) - [매주 토요일 / 강사:최인영]",
@@ -705,63 +677,6 @@ window.KIDS_DATA = {
    "image": null,
    "description": "아이들만 참여하는 프로그램입니다. 대상 연령을 꼭 지켜주시길 바랍니다.",
    "area": "도봉동",
-   "firstSeen": "2026-12-14"
-  },
-  {
-   "id": "unilib-104p408",
-   "org": "unilib",
-   "title": "[북스타트] 북스타트 후속활동 <우리 아기 그림책 놀이>",
-   "facility": "도봉기적의도서관",
-   "category": "독서문화프로그램",
-   "target": "미취학 어린이(+보호자)",
-   "ageTags": [
-    "preschool",
-    "family"
-   ],
-   "programStart": "2026-12-24",
-   "programEnd": "2026-12-24",
-   "schedule": "16:30~17:30 (목 요일)",
-   "sessions": null,
-   "applyStart": "2026-12-09",
-   "applyEnd": "2026-12-24",
-   "applyMethod": "선착순",
-   "capacity": 8,
-   "applied": 11,
-   "fee": 0,
-   "feeText": "무료",
-   "statusText": "대기접수",
-   "url": "https://www.unilib.dobong.kr/edusat/view.do?edu_idx=6383",
-   "image": null,
-   "description": "이야기 선생님과 함께 그림책을 읽고 후속활동을 해요",
-   "area": "도봉동",
-   "firstSeen": "2026-12-07"
-  },
-  {
-   "id": "unilib-x2n6dl",
-   "org": "unilib",
-   "title": "[북스타트 후속프로그램] 산타 할아버지 질문 있어요!:크리스마스 양말 만들기 (12/24)",
-   "facility": "쌍문채움도서관",
-   "category": "독서문화프로그램",
-   "target": "36개월 이상 미취학 아동",
-   "ageTags": [
-    "preschool"
-   ],
-   "programStart": "2026-12-24",
-   "programEnd": "2026-12-24",
-   "schedule": "16:30~ (목 요일)",
-   "sessions": null,
-   "applyStart": "2026-12-11",
-   "applyEnd": "2026-12-23",
-   "applyMethod": "선착순",
-   "capacity": 6,
-   "applied": 8,
-   "fee": 0,
-   "feeText": "무료",
-   "statusText": "기간종료",
-   "url": "https://www.unilib.dobong.kr/edusat/view.do?edu_idx=6366",
-   "image": null,
-   "description": null,
-   "area": "쌍문동",
    "firstSeen": "2026-12-14"
   },
   {
@@ -930,7 +845,7 @@ window.KIDS_DATA = {
    "applied": null,
    "fee": 0,
    "feeText": "무료",
-   "statusText": "예약마감",
+   "statusText": "접수종료",
    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261118174230321375",
    "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794991374036I18WNCVZ8KJIHIX0YRPFS5JJB",
    "description": null,
@@ -1007,11 +922,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-24",
+   "programStart": "2026-12-25",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-24",
+   "applyStart": "2026-12-25",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1035,11 +950,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-24",
+   "programStart": "2026-12-25",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-24",
+   "applyStart": "2026-12-25",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1063,11 +978,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-24",
+   "programStart": "2026-12-25",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-24",
+   "applyStart": "2026-12-25",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1091,11 +1006,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-24",
+   "programStart": "2026-12-25",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-24",
+   "applyStart": "2026-12-25",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1119,11 +1034,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-24",
+   "programStart": "2026-12-25",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-24",
+   "applyStart": "2026-12-25",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1147,11 +1062,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-24",
+   "programStart": "2026-12-25",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-24",
+   "applyStart": "2026-12-25",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1175,11 +1090,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-24",
+   "programStart": "2026-12-25",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-24",
+   "applyStart": "2026-12-25",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1203,11 +1118,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-24",
+   "programStart": "2026-12-25",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-24",
+   "applyStart": "2026-12-25",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,

@@ -3,7 +3,7 @@
  "sourceName": "서울시 공공서비스예약 (도봉구)",
  "sourceUrl": "https://yeyak.seoul.go.kr",
  "listUrl": "https://data.seoul.go.kr/dataList/OA-20497/S/1/datasetView.do",
- "collectedAt": "2026-12-24",
+ "collectedAt": "2026-12-25",
  "howToCollect": "scripts/collect-seoul-api.js(서울 열린데이터광장 공공서비스예약 정보 API) → scripts/build-regions.js가 도봉구 몫만 이 파일로 씀. 장소의 동은 장소 좌표로 찾음.",
  "facilities": [
   {
@@ -176,7 +176,7 @@
    "applied": null,
    "fee": 0,
    "feeText": "무료",
-   "statusText": "예약마감",
+   "statusText": "접수종료",
    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261118174230321375",
    "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794991374036I18WNCVZ8KJIHIX0YRPFS5JJB",
    "description": null
@@ -241,11 +241,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-24",
+   "programStart": "2026-12-25",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-24",
+   "applyStart": "2026-12-25",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -265,11 +265,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-24",
+   "programStart": "2026-12-25",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-24",
+   "applyStart": "2026-12-25",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -289,11 +289,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-24",
+   "programStart": "2026-12-25",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-24",
+   "applyStart": "2026-12-25",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -313,11 +313,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-24",
+   "programStart": "2026-12-25",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-24",
+   "applyStart": "2026-12-25",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -337,11 +337,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-24",
+   "programStart": "2026-12-25",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-24",
+   "applyStart": "2026-12-25",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -361,11 +361,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-24",
+   "programStart": "2026-12-25",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-24",
+   "applyStart": "2026-12-25",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -385,11 +385,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-24",
+   "programStart": "2026-12-25",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-24",
+   "applyStart": "2026-12-25",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -409,11 +409,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-24",
+   "programStart": "2026-12-25",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-24",
+   "applyStart": "2026-12-25",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
