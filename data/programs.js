@@ -1,7 +1,7 @@
 /* 자동 생성: scripts/build-data.js — 직접 고치지 말고 data/raw/의 수집 결과를 고친 뒤 다시 실행하세요 */
 window.KIDS_DATA = {
  "region": "도봉구",
- "collectedAt": "2026-12-25",
+ "collectedAt": "2026-12-26",
  "types": [
   {
    "key": "library",
@@ -44,7 +44,7 @@ window.KIDS_DATA = {
    "note": null,
    "method": "public",
    "statusKey": "seoul-api",
-   "collectedAt": "2026-12-25"
+   "collectedAt": "2026-12-26"
   },
   {
    "key": "childcare",
@@ -324,6 +324,15 @@ window.KIDS_DATA = {
    "url": "https://www.unilib.dobong.kr/contents.do?idx=398",
    "lat": null,
    "lng": null
+  },
+  {
+   "org": "yeyak",
+   "name": "김근태기념도서관",
+   "address": null,
+   "area": "도봉동",
+   "url": null,
+   "lat": 37.68767,
+   "lng": 127.04402
   },
   {
    "org": "yeyak",
@@ -764,6 +773,34 @@ window.KIDS_DATA = {
    "firstSeen": "2026-12-14"
   },
   {
+   "id": "yeyak-ga6wtg",
+   "org": "yeyak",
+   "title": "김근태기념도서관 전시 연계프로그램 <말과 몸이 함께 걷는 길>",
+   "facility": "김근태기념도서관",
+   "category": "문화체험 > 문화행사",
+   "target": "가족",
+   "ageTags": [
+    "family"
+   ],
+   "programStart": "2027-01-09",
+   "programEnd": "2027-01-09",
+   "schedule": null,
+   "sessions": null,
+   "applyStart": "2026-12-26",
+   "applyEnd": "2027-01-08",
+   "applyMethod": "온라인 예약 (서울시 공공서비스예약) · 12/26 09:00부터",
+   "capacity": null,
+   "applied": null,
+   "fee": 0,
+   "feeText": "무료",
+   "statusText": "안내중",
+   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261224143039332918",
+   "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1798090549776RFPVCJHKC9KIBDENOA9ON9ZHH",
+   "description": "김근태기념도서관 민주주의·인권 기획전 《동행: 함께 살아가기 위해》 전시 연계프로그램 말과 몸이 함께 걷는 길 2026년 12월 1일부터 2027년 1월 31일까지 진행되는 민주주의·인권 기획전 《동행: 함께 살아가기 위해》는 예술을 통해 일상과 사회 속 다양한 관계를 살펴보고, 서로 다른 존재들이 함께 살아가는 방식에 대해 생각해 보는 전시입니다. 전시연계워크숍 <말과 몸이 함께 걷는 길>은 언어와 몸의 움직임, 미술적 표현을 통해 서로의 생각과 감각이 다를 수 있음을 발견하는 참여형 예술교육 프로그램입니다. 서로의 다름을 인식하…",
+   "area": "도봉동",
+   "firstSeen": "2026-12-26"
+  },
+  {
    "id": "yeyak-1544bzu",
    "org": "yeyak",
    "title": "[초안산가드닝센터][금요일][토요일]12월/가드닝/셀프플랜팅",
@@ -922,11 +959,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-25",
+   "programStart": "2026-12-26",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-25",
+   "applyStart": "2026-12-26",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -950,11 +987,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-25",
+   "programStart": "2026-12-26",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-25",
+   "applyStart": "2026-12-26",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -978,11 +1015,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-25",
+   "programStart": "2026-12-26",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-25",
+   "applyStart": "2026-12-26",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1006,11 +1043,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-25",
+   "programStart": "2026-12-26",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-25",
+   "applyStart": "2026-12-26",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1034,11 +1071,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-25",
+   "programStart": "2026-12-26",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-25",
+   "applyStart": "2026-12-26",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1062,11 +1099,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-25",
+   "programStart": "2026-12-26",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-25",
+   "applyStart": "2026-12-26",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1090,11 +1127,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-25",
+   "programStart": "2026-12-26",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-25",
+   "applyStart": "2026-12-26",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1118,11 +1155,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-25",
+   "programStart": "2026-12-26",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-25",
+   "applyStart": "2026-12-26",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
