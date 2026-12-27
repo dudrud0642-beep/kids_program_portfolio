@@ -1,7 +1,7 @@
 /* 자동 생성: scripts/build-data.js — 직접 고치지 말고 data/raw/의 수집 결과를 고친 뒤 다시 실행하세요 */
 window.KIDS_DATA = {
  "region": "도봉구",
- "collectedAt": "2026-12-26",
+ "collectedAt": "2026-12-27",
  "types": [
   {
    "key": "library",
@@ -44,7 +44,7 @@ window.KIDS_DATA = {
    "note": null,
    "method": "public",
    "statusKey": "seoul-api",
-   "collectedAt": "2026-12-26"
+   "collectedAt": "2026-12-27"
   },
   {
    "key": "childcare",
@@ -546,34 +546,6 @@ window.KIDS_DATA = {
    "firstSeen": "2026-12-17"
   },
   {
-   "id": "unilib-1h34vhp",
-   "org": "unilib",
-   "title": "[문화교실] 2026년 4기 보드게임(초등 저학년) - [매주 토요일 / 강사:최인영]",
-   "facility": "도봉문화정보도서관",
-   "category": "문화교실",
-   "target": "초등 1~3학년",
-   "ageTags": [
-    "elem-low"
-   ],
-   "programStart": "2026-11-07",
-   "programEnd": "2026-12-26",
-   "schedule": "10:00~11:30 (매주 토 요일)",
-   "sessions": null,
-   "applyStart": "2026-10-25",
-   "applyEnd": "2026-10-31",
-   "applyMethod": "선착순",
-   "capacity": 16,
-   "applied": 10,
-   "fee": 20000,
-   "feeText": "20,000원",
-   "statusText": "기간종료",
-   "url": "https://www.unilib.dobong.kr/edusat2/view.do?edu_idx=922",
-   "image": null,
-   "description": null,
-   "area": "창동",
-   "firstSeen": "2026-10-19"
-  },
-  {
    "id": "unilib-eienkn",
    "org": "unilib",
    "title": "[2026년 하반기] 레고코딩 B (매주 월 17:00~17:50 / 초등 3~5학년)",
@@ -715,35 +687,6 @@ window.KIDS_DATA = {
    "firstSeen": "2026-11-30"
   },
   {
-   "id": "unilib-10ynx35",
-   "org": "unilib",
-   "title": "동아리와 함께 하는 <프랑스 자수 파우치 만들기>",
-   "facility": "둘리도서관",
-   "category": "독서문화프로그램",
-   "target": "초등 3-6학년",
-   "ageTags": [
-    "elem-low",
-    "elem-high"
-   ],
-   "programStart": "2026-12-26",
-   "programEnd": "2026-12-26",
-   "schedule": "14:00~16:00 (토 요일)",
-   "sessions": null,
-   "applyStart": "2026-12-02",
-   "applyEnd": "2026-12-23",
-   "applyMethod": "선착순",
-   "capacity": 8,
-   "applied": 13,
-   "fee": 0,
-   "feeText": "무료",
-   "statusText": "기간종료",
-   "url": "https://www.unilib.dobong.kr/edusat/view.do?edu_idx=6380",
-   "image": null,
-   "description": "희동이 자수방 동아리 선생님과 함께하는 프랑스자수 파우치 만들기 프로그램에 친구들을 초대합니다! 친구나 가족에게 예쁜 선물을 만들어봐요",
-   "area": "쌍문동",
-   "firstSeen": "2026-12-03"
-  },
-  {
    "id": "unilib-122mbv1",
    "org": "unilib",
    "title": "「두근두근, 나도 1학년」 예비 초등학생 겨울방학프로그램",
@@ -793,7 +736,7 @@ window.KIDS_DATA = {
    "applied": null,
    "fee": 0,
    "feeText": "무료",
-   "statusText": "안내중",
+   "statusText": "접수중",
    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261224143039332918",
    "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1798090549776RFPVCJHKC9KIBDENOA9ON9ZHH",
    "description": "김근태기념도서관 민주주의·인권 기획전 《동행: 함께 살아가기 위해》 전시 연계프로그램 말과 몸이 함께 걷는 길 2026년 12월 1일부터 2027년 1월 31일까지 진행되는 민주주의·인권 기획전 《동행: 함께 살아가기 위해》는 예술을 통해 일상과 사회 속 다양한 관계를 살펴보고, 서로 다른 존재들이 함께 살아가는 방식에 대해 생각해 보는 전시입니다. 전시연계워크숍 <말과 몸이 함께 걷는 길>은 언어와 몸의 움직임, 미술적 표현을 통해 서로의 생각과 감각이 다를 수 있음을 발견하는 참여형 예술교육 프로그램입니다. 서로의 다름을 인식하…",
@@ -959,11 +902,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-26",
+   "programStart": "2026-12-27",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-26",
+   "applyStart": "2026-12-27",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -987,11 +930,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-26",
+   "programStart": "2026-12-27",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-26",
+   "applyStart": "2026-12-27",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1015,11 +958,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-26",
+   "programStart": "2026-12-27",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-26",
+   "applyStart": "2026-12-27",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1043,11 +986,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-26",
+   "programStart": "2026-12-27",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-26",
+   "applyStart": "2026-12-27",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1071,11 +1014,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-26",
+   "programStart": "2026-12-27",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-26",
+   "applyStart": "2026-12-27",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1099,11 +1042,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-26",
+   "programStart": "2026-12-27",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-26",
+   "applyStart": "2026-12-27",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1127,11 +1070,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-26",
+   "programStart": "2026-12-27",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-26",
+   "applyStart": "2026-12-27",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1155,11 +1098,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-26",
+   "programStart": "2026-12-27",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-26",
+   "applyStart": "2026-12-27",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1311,7 +1254,7 @@ window.KIDS_DATA = {
    "applied": null,
    "fee": 0,
    "feeText": "무료",
-   "statusText": "예약마감",
+   "statusText": "접수종료",
    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261203153112452771",
    "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796282806827C1R7S7UKQ5U1EBPNMR3KGYYLG",
    "description": "서울로봇인공지능과학관 협업 프로그램 AI는 마법사일까? -꼬마 AI탐정단의 세 가지 미션- \"AI가 상상 속 친구를 불러낼 수 있을까요?\"🤖✨ 선생님과 함께 AI의 신기하고 특별한 능력을 직접 만나보고 🎲부모님과 함께하는 즐거운 게임 속에서 AI를 똑똑하고 안전하게 사용하는 방법도 자연스럽게 배워요. ☃️겨울방학, 가족과 함께 AI와 친구가 되는 특별한 시간을 만들어보세요.🪄 ⭐아이와 보호자가 함께 참여하는 가족 프로그램입니다.⭐ 많은 관심과 참여를 기다립니다. ____________________________ _______…",

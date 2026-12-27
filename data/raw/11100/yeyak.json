@@ -3,7 +3,7 @@
  "sourceName": "서울시 공공서비스예약 (도봉구)",
  "sourceUrl": "https://yeyak.seoul.go.kr",
  "listUrl": "https://data.seoul.go.kr/dataList/OA-20497/S/1/datasetView.do",
- "collectedAt": "2026-12-26",
+ "collectedAt": "2026-12-27",
  "howToCollect": "scripts/collect-seoul-api.js(서울 열린데이터광장 공공서비스예약 정보 API) → scripts/build-regions.js가 도봉구 몫만 이 파일로 씀. 장소의 동은 장소 좌표로 찾음.",
  "facilities": [
   {
@@ -131,7 +131,7 @@
    "applied": null,
    "fee": 0,
    "feeText": "무료",
-   "statusText": "안내중",
+   "statusText": "접수중",
    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261224143039332918",
    "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1798090549776RFPVCJHKC9KIBDENOA9ON9ZHH",
    "description": "김근태기념도서관 민주주의·인권 기획전 《동행: 함께 살아가기 위해》 전시 연계프로그램 말과 몸이 함께 걷는 길 2026년 12월 1일부터 2027년 1월 31일까지 진행되는 민주주의·인권 기획전 《동행: 함께 살아가기 위해》는 예술을 통해 일상과 사회 속 다양한 관계를 살펴보고, 서로 다른 존재들이 함께 살아가는 방식에 대해 생각해 보는 전시입니다. 전시연계워크숍 <말과 몸이 함께 걷는 길>은 언어와 몸의 움직임, 미술적 표현을 통해 서로의 생각과 감각이 다를 수 있음을 발견하는 참여형 예술교육 프로그램입니다. 서로의 다름을 인식하…"
@@ -273,11 +273,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-26",
+   "programStart": "2026-12-27",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-26",
+   "applyStart": "2026-12-27",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -297,11 +297,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-26",
+   "programStart": "2026-12-27",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-26",
+   "applyStart": "2026-12-27",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -321,11 +321,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-26",
+   "programStart": "2026-12-27",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-26",
+   "applyStart": "2026-12-27",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -345,11 +345,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-26",
+   "programStart": "2026-12-27",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-26",
+   "applyStart": "2026-12-27",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -369,11 +369,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-26",
+   "programStart": "2026-12-27",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-26",
+   "applyStart": "2026-12-27",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -393,11 +393,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-26",
+   "programStart": "2026-12-27",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-26",
+   "applyStart": "2026-12-27",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -417,11 +417,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-26",
+   "programStart": "2026-12-27",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-26",
+   "applyStart": "2026-12-27",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -441,11 +441,11 @@
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-26",
+   "programStart": "2026-12-27",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-26",
+   "applyStart": "2026-12-27",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -577,7 +577,7 @@
    "applied": null,
    "fee": 0,
    "feeText": "무료",
-   "statusText": "예약마감",
+   "statusText": "접수종료",
    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261203153112452771",
    "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796282806827C1R7S7UKQ5U1EBPNMR3KGYYLG",
    "description": "서울로봇인공지능과학관 협업 프로그램 AI는 마법사일까? -꼬마 AI탐정단의 세 가지 미션- \"AI가 상상 속 친구를 불러낼 수 있을까요?\"🤖✨ 선생님과 함께 AI의 신기하고 특별한 능력을 직접 만나보고 🎲부모님과 함께하는 즐거운 게임 속에서 AI를 똑똑하고 안전하게 사용하는 방법도 자연스럽게 배워요. ☃️겨울방학, 가족과 함께 AI와 친구가 되는 특별한 시간을 만들어보세요.🪄 ⭐아이와 보호자가 함께 참여하는 가족 프로그램입니다.⭐ 많은 관심과 참여를 기다립니다. ____________________________ _______…"
