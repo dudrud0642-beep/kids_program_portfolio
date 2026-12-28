@@ -1,7 +1,7 @@
 /* 자동 생성: scripts/build-data.js — 직접 고치지 말고 data/raw/의 수집 결과를 고친 뒤 다시 실행하세요 */
 window.KIDS_DATA = {
  "region": "도봉구",
- "collectedAt": "2026-12-27",
+ "collectedAt": "2026-12-28",
  "types": [
   {
    "key": "library",
@@ -22,7 +22,7 @@ window.KIDS_DATA = {
    "note": null,
    "method": "crawl",
    "statusKey": "11100/unilib",
-   "collectedAt": "2026-12-24"
+   "collectedAt": "2026-12-28"
   },
   {
    "key": "dbfac",
@@ -33,7 +33,7 @@ window.KIDS_DATA = {
    "note": null,
    "method": "crawl",
    "statusKey": "11100/dbfac",
-   "collectedAt": "2026-12-24"
+   "collectedAt": "2026-12-28"
   },
   {
    "key": "yeyak",
@@ -44,7 +44,7 @@ window.KIDS_DATA = {
    "note": null,
    "method": "public",
    "statusKey": "seoul-api",
-   "collectedAt": "2026-12-27"
+   "collectedAt": "2026-12-28"
   },
   {
    "key": "childcare",
@@ -132,7 +132,7 @@ window.KIDS_DATA = {
    "note": null,
    "method": "crawl",
    "statusKey": "11100/dooly",
-   "collectedAt": "2026-12-24"
+   "collectedAt": "2026-12-28"
   }
  ],
  "facilities": [
@@ -363,6 +363,24 @@ window.KIDS_DATA = {
   },
   {
    "org": "yeyak",
+   "name": "서울특별시 도봉구 마들로 668  (도봉동)",
+   "address": null,
+   "area": "도봉동",
+   "url": null,
+   "lat": 37.66967,
+   "lng": 127.04653
+  },
+  {
+   "org": "yeyak",
+   "name": "서울시립 사진미술관",
+   "address": null,
+   "area": "창동",
+   "url": null,
+   "lat": 37.655322,
+   "lng": 127.049004
+  },
+  {
+   "org": "yeyak",
    "name": "서울특별시 도봉구 노해로 227 (쌍문동)",
    "address": null,
    "area": "쌍문동",
@@ -396,15 +414,6 @@ window.KIDS_DATA = {
    "url": null,
    "lat": 37.68316,
    "lng": 127.04793
-  },
-  {
-   "org": "yeyak",
-   "name": "서울특별시 도봉구 마들로 668  (도봉동)",
-   "address": null,
-   "area": "도봉동",
-   "url": null,
-   "lat": 37.66967,
-   "lng": 127.04653
   },
   {
    "org": "yeyak",
@@ -544,6 +553,93 @@ window.KIDS_DATA = {
    "description": "독서, 관측, 체험활동을 진행합니다.",
    "area": "창동",
    "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "unilib-x2qbvk",
+   "org": "unilib",
+   "title": "2027년 겨울 독서교실 「그림책으로 만나는 STEAM 융합교육」",
+   "facility": "도봉아이나라도서관",
+   "category": "독서문화프로그램",
+   "target": "초등 2-4학년",
+   "ageTags": [
+    "elem-low",
+    "elem-high"
+   ],
+   "programStart": "2027-01-15",
+   "programEnd": "2027-01-15",
+   "schedule": "10:00~12:00 (금 요일)",
+   "sessions": null,
+   "applyStart": "2026-12-30",
+   "applyEnd": "2027-01-06",
+   "applyMethod": "선착순",
+   "capacity": 12,
+   "applied": 0,
+   "fee": 0,
+   "feeText": "무료",
+   "statusText": "접수준비",
+   "url": "https://www.unilib.dobong.kr/edusat/view.do?edu_idx=6398",
+   "image": null,
+   "description": null,
+   "area": "창동",
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "unilib-118kda5",
+   "org": "unilib",
+   "title": "2027년 겨울 독서교실 「그림책으로 만나는 STEAM 융합교육」",
+   "facility": "도봉아이나라도서관",
+   "category": "독서문화프로그램",
+   "target": "초등 2-4학년",
+   "ageTags": [
+    "elem-low",
+    "elem-high"
+   ],
+   "programStart": "2027-01-13",
+   "programEnd": "2027-01-13",
+   "schedule": "10:00~12:00 (수 요일)",
+   "sessions": null,
+   "applyStart": "2026-12-30",
+   "applyEnd": "2027-01-06",
+   "applyMethod": "선착순",
+   "capacity": 12,
+   "applied": 0,
+   "fee": 0,
+   "feeText": "무료",
+   "statusText": "접수준비",
+   "url": "https://www.unilib.dobong.kr/edusat/view.do?edu_idx=6397",
+   "image": null,
+   "description": null,
+   "area": "창동",
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "unilib-10ykrl6",
+   "org": "unilib",
+   "title": "2027년 겨울 독서교실 「그림책으로 만나는 STEAM 융합교육」",
+   "facility": "도봉아이나라도서관",
+   "category": "독서문화프로그램",
+   "target": "초등 2-4학년",
+   "ageTags": [
+    "elem-low",
+    "elem-high"
+   ],
+   "programStart": "2027-01-11",
+   "programEnd": "2027-01-11",
+   "schedule": "10:00~12:00 (월 요일)",
+   "sessions": null,
+   "applyStart": "2026-12-30",
+   "applyEnd": "2027-01-06",
+   "applyMethod": "선착순",
+   "capacity": 12,
+   "applied": 0,
+   "fee": 0,
+   "feeText": "무료",
+   "statusText": "접수준비",
+   "url": "https://www.unilib.dobong.kr/edusat/view.do?edu_idx=6396",
+   "image": null,
+   "description": null,
+   "area": "창동",
+   "firstSeen": "2026-12-28"
   },
   {
    "id": "unilib-eienkn",
@@ -687,6 +783,90 @@ window.KIDS_DATA = {
    "firstSeen": "2026-11-30"
   },
   {
+   "id": "unilib-10ol5w7",
+   "org": "unilib",
+   "title": "[동아리] 2027 청소년 독서동아리 <책매진 4기> 모집",
+   "facility": "김근태기념도서관",
+   "category": "독서문화프로그램",
+   "target": "중등 1학년~3학년",
+   "ageTags": [
+    "elem-low"
+   ],
+   "programStart": "2027-01-01",
+   "programEnd": "2027-12-31",
+   "schedule": "프로그램 준비 및 운영 시 모임 진행 (일,토 요일)",
+   "sessions": null,
+   "applyStart": "2026-12-26",
+   "applyEnd": "2027-12-31",
+   "applyMethod": "선착순",
+   "capacity": 5,
+   "applied": 0,
+   "fee": 0,
+   "feeText": "무료",
+   "statusText": "접수중",
+   "url": "https://www.unilib.dobong.kr/edusat/view.do?edu_idx=6395",
+   "image": null,
+   "description": "김근태기념도서관 청소년 독서동아리 '책매진 4기'에서 영어책을 함께 읽고, 어린이들에게 책 읽는 즐거움을 전할 청소년 친구들을 모집합니다!",
+   "area": "도봉동",
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "unilib-zumcta",
+   "org": "unilib",
+   "title": "[동아리] 2027 어린이 독서동아리 <북Book띠부띠부> 모집",
+   "facility": "김근태기념도서관",
+   "category": "독서문화프로그램",
+   "target": "초등 4-6학년",
+   "ageTags": [
+    "elem-high"
+   ],
+   "programStart": "2027-01-17",
+   "programEnd": "2027-12-19",
+   "schedule": "오후 2시~4시 (일 요일)",
+   "sessions": null,
+   "applyStart": "2026-12-26",
+   "applyEnd": "2027-12-19",
+   "applyMethod": "선착순",
+   "capacity": 5,
+   "applied": 2,
+   "fee": 0,
+   "feeText": "무료",
+   "statusText": "접수중",
+   "url": "https://www.unilib.dobong.kr/edusat/view.do?edu_idx=6392",
+   "image": null,
+   "description": "김근태기념도서관 어린이 독서동아리에서 정기모임을 함께할 어린이 친구들을 모집합니다. 다양한 책을 읽고, 생각을 나누며 함께 성장하는 독서동아리에 참여해 보세요!",
+   "area": "도봉동",
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "unilib-zkmr4b",
+   "org": "unilib",
+   "title": "전시 연계프로그램 <말과 몸이 함께 걷는 길>",
+   "facility": "김근태기념도서관",
+   "category": "독서문화프로그램",
+   "target": "가족",
+   "ageTags": [
+    "family"
+   ],
+   "programStart": "2027-01-09",
+   "programEnd": "2027-01-09",
+   "schedule": "13:00~15:00 (토 요일)",
+   "sessions": null,
+   "applyStart": "2026-12-26",
+   "applyEnd": "2027-01-08",
+   "applyMethod": "선착순",
+   "capacity": 4,
+   "applied": 1,
+   "fee": 0,
+   "feeText": "무료",
+   "statusText": "접수중",
+   "url": "https://www.unilib.dobong.kr/edusat/view.do?edu_idx=6391",
+   "image": null,
+   "description": "전시연계워크숍 <말과 몸이 함께 걷는 길>은 언어와 몸의 움직임, 미술적 표현을 통해 서로의 생각과 감각이 다를 수 있음을 발견하는 참여형 예술교육 프로그램입니다. 서로의 다름을 인식하고 함께하는 다양한 방법을 경험하는 자리에 가족 여러분을 초대합니다.",
+   "area": "도봉동",
+   "firstSeen": "2026-12-28"
+  },
+  {
    "id": "unilib-122mbv1",
    "org": "unilib",
    "title": "「두근두근, 나도 1학년」 예비 초등학생 겨울방학프로그램",
@@ -705,7 +885,7 @@ window.KIDS_DATA = {
    "applyEnd": "2027-01-04",
    "applyMethod": "선착순",
    "capacity": 7,
-   "applied": 9,
+   "applied": 7,
    "fee": 0,
    "feeText": "무료",
    "statusText": "대기접수",
@@ -893,6 +1073,121 @@ window.KIDS_DATA = {
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "yeyak-1lkhyg7",
+   "org": "yeyak",
+   "title": "서울형 키즈카페 도봉구 도봉2동1호점(봉봉트레킹)",
+   "facility": "서울특별시 도봉구 마들로 668  (도봉동)",
+   "category": "문화체험 > 서울형키즈카페",
+   "target": "유아",
+   "ageTags": [
+    "preschool"
+   ],
+   "programStart": "2026-12-28",
+   "programEnd": "2027-01-04",
+   "schedule": null,
+   "sessions": null,
+   "applyStart": "2026-12-28",
+   "applyEnd": "2027-01-04",
+   "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
+   "capacity": null,
+   "applied": null,
+   "fee": null,
+   "feeText": "유료",
+   "statusText": "접수중",
+   "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DB231001",
+   "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/8/28/636173db-3c38-4554-bf69-035fb5b290e9.jpg",
+   "description": null,
+   "area": "도봉동",
+   "firstSeen": null
+  },
+  {
+   "id": "yeyak-r5jtit",
+   "org": "yeyak",
+   "title": "서울시립 사진미술관 : 작가와의 대화 vol.2 김규식&amp;amp;amp;amp;amp;유운성",
+   "facility": "서울시립 사진미술관",
+   "category": "문화체험 > 문화행사",
+   "target": "제한없음(어린이 수업 제외)",
+   "ageTags": [
+    "elem-low",
+    "elem-high"
+   ],
+   "programStart": "2027-01-09",
+   "programEnd": "2027-01-09",
+   "schedule": null,
+   "sessions": null,
+   "applyStart": "2026-12-28",
+   "applyEnd": "2027-01-07",
+   "applyMethod": "온라인 예약 (서울시 공공서비스예약) · 12/28 15:00부터",
+   "capacity": null,
+   "applied": null,
+   "fee": 0,
+   "feeText": "무료",
+   "statusText": "안내중",
+   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261224153256611472",
+   "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1798094787289OL792CUTPOH04DOMQFKAFKIIY",
+   "description": "전시 연계 프로그램 〈사진의 이웃들〉 〈사진의 이웃들〉은 서울시립 사진미술관《눈을 감으면》의 전시 연계 프로그램으로 사진 곁에 있는 이웃 분야의 언어를 교차하며 생각해 보는 자리입니다. 작가의 작업 세계를 가로지르는 방법론을 연구자와 마주 앉아 함께 읽어 나갑니다. 사진과 사진이 바꿔 온 이웃 세계를 바라볼 때, 무엇이 새롭게 보일까요? 참여 작가와 각 분야의 이야기를 함께 듣는〈작가와의 대화〉, 천문학과 매체미학의 시선으로 전시의 물음을 넓혀 보는 강연〈전문가의 렌즈〉, 산과 밤하늘의 풍경을 촬영하는 기법과, 작은 구멍 하나로 직…",
+   "area": "창동",
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "yeyak-e6x5va",
+   "org": "yeyak",
+   "title": "서울시립 사진미술관 : 작가와의 대화 vol.3 양승원&amp;amp;amp;amp;문혜진",
+   "facility": "서울시립 사진미술관",
+   "category": "문화체험 > 문화행사",
+   "target": "제한없음(어린이 수업 제외)",
+   "ageTags": [
+    "elem-low",
+    "elem-high"
+   ],
+   "programStart": "2027-01-16",
+   "programEnd": "2027-01-16",
+   "schedule": null,
+   "sessions": null,
+   "applyStart": "2026-12-28",
+   "applyEnd": "2027-01-14",
+   "applyMethod": "온라인 예약 (서울시 공공서비스예약) · 12/28 15:00부터",
+   "capacity": null,
+   "applied": null,
+   "fee": 0,
+   "feeText": "무료",
+   "statusText": "안내중",
+   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261224155201798916",
+   "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17980952386380GBJO82B0GBZU5VAYOK11HS3E",
+   "description": "전시 연계 프로그램 〈사진의 이웃들〉 〈사진의 이웃들〉은 서울시립 사진미술관《눈을 감으면》의 전시 연계 프로그램으로 사진 곁에 있는 이웃 분야의 언어를 교차하며 생각해 보는 자리입니다. 작가의 작업 세계를 가로지르는 방법론을 연구자와 마주 앉아 함께 읽어 나갑니다. 사진과 사진이 바꿔 온 이웃 세계를 바라볼 때, 무엇이 새롭게 보일까요? 참여 작가와 각 분야의 이야기를 함께 듣는〈작가와의 대화〉, 천문학과 매체미학의 시선으로 전시의 물음을 넓혀 보는 강연〈전문가의 렌즈〉, 산과 밤하늘의 풍경을 촬영하는 기법과, 작은 구멍 하나로 직…",
+   "area": "창동",
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "yeyak-1965p0b",
+   "org": "yeyak",
+   "title": "서울시립 사진미술관 : 작가와의 대화 vol.4 이의록&amp;amp;amp;정애리",
+   "facility": "서울시립 사진미술관",
+   "category": "문화체험 > 문화행사",
+   "target": "제한없음(어린이 수업 제외)",
+   "ageTags": [
+    "elem-low",
+    "elem-high"
+   ],
+   "programStart": "2027-01-23",
+   "programEnd": "2027-01-23",
+   "schedule": null,
+   "sessions": null,
+   "applyStart": "2026-12-28",
+   "applyEnd": "2027-01-21",
+   "applyMethod": "온라인 예약 (서울시 공공서비스예약) · 12/28 15:00부터",
+   "capacity": null,
+   "applied": null,
+   "fee": 0,
+   "feeText": "무료",
+   "statusText": "안내중",
+   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261224155633381129",
+   "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1798097172338GPWC509ZJL7WI80J7HUWB2ON3",
+   "description": "전시 연계 프로그램 〈사진의 이웃들〉 〈사진의 이웃들〉은 서울시립 사진미술관《눈을 감으면》의 전시 연계 프로그램으로 사진 곁에 있는 이웃 분야의 언어를 교차하며 생각해 보는 자리입니다. 작가의 작업 세계를 가로지르는 방법론을 연구자와 마주 앉아 함께 읽어 나갑니다. 사진과 사진이 바꿔 온 이웃 세계를 바라볼 때, 무엇이 새롭게 보일까요? 참여 작가와 각 분야의 이야기를 함께 듣는〈작가와의 대화〉, 천문학과 매체미학의 시선으로 전시의 물음을 넓혀 보는 강연〈전문가의 렌즈〉, 산과 밤하늘의 풍경을 촬영하는 기법과, 작은 구멍 하나로 직…",
+   "area": "창동",
+   "firstSeen": "2026-12-28"
+  },
+  {
    "id": "yeyak-19a88lf",
    "org": "yeyak",
    "title": "서울형 키즈카페 도봉구 쌍문2동점(쌍문별 탐험대)",
@@ -902,11 +1197,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-27",
+   "programStart": "2026-12-28",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-27",
+   "applyStart": "2026-12-28",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -930,11 +1225,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-27",
+   "programStart": "2026-12-28",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-27",
+   "applyStart": "2026-12-28",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -958,11 +1253,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-27",
+   "programStart": "2026-12-28",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-27",
+   "applyStart": "2026-12-28",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -986,11 +1281,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-27",
+   "programStart": "2026-12-28",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-27",
+   "applyStart": "2026-12-28",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1005,34 +1300,6 @@ window.KIDS_DATA = {
    "firstSeen": null
   },
   {
-   "id": "yeyak-1lkhyg7",
-   "org": "yeyak",
-   "title": "서울형 키즈카페 도봉구 도봉2동1호점(봉봉트레킹)",
-   "facility": "서울특별시 도봉구 마들로 668  (도봉동)",
-   "category": "문화체험 > 서울형키즈카페",
-   "target": "유아",
-   "ageTags": [
-    "preschool"
-   ],
-   "programStart": "2026-12-27",
-   "programEnd": "2027-01-04",
-   "schedule": null,
-   "sessions": null,
-   "applyStart": "2026-12-27",
-   "applyEnd": "2027-01-04",
-   "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
-   "capacity": null,
-   "applied": null,
-   "fee": null,
-   "feeText": "유료",
-   "statusText": "접수중",
-   "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DB231001",
-   "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/8/28/636173db-3c38-4554-bf69-035fb5b290e9.jpg",
-   "description": null,
-   "area": "도봉동",
-   "firstSeen": null
-  },
-  {
    "id": "yeyak-12pf5ak",
    "org": "yeyak",
    "title": "서울형 키즈카페 도봉구 방학1동2호점(오밀조밀숲, 놀다람)",
@@ -1042,11 +1309,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-27",
+   "programStart": "2026-12-28",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-27",
+   "applyStart": "2026-12-28",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1070,11 +1337,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-27",
+   "programStart": "2026-12-28",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-27",
+   "applyStart": "2026-12-28",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1098,11 +1365,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-27",
+   "programStart": "2026-12-28",
    "programEnd": "2027-01-04",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-27",
+   "applyStart": "2026-12-28",
    "applyEnd": "2027-01-04",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1231,35 +1498,6 @@ window.KIDS_DATA = {
    "description": "겨울방학 특별프로그램 ☃️ 라임 윈터스쿨 🏫 🎤여러분 오래 기다리셨습니다. 서울로봇인공지능과학관 a.k.a 라임(RAIM) 에서 겨울방학 특별 프로그램 '라임 윈터스쿨' 로 여러분들을 다시 만나러 왔습니다!👏👏 로봇 과 AI , 그리고 메이킹 까지! 이번 겨울방학은 라임(RAIM)에서 만날까요? 🪄 접수 : 26. 12. 1. 10:00 ~ 서울시공공서비스예약 접수시작 *참여자의 이름 과 나이 를 꼭 적어주세요.* 잠깐! * 라임 윈터스쿨은 '4차시' 수업입니다.* *라임 윈터스쿨은 프로그램마다 운영일자가 다르므로 신청시 …",
    "area": "창동",
    "firstSeen": "2026-11-29"
-  },
-  {
-   "id": "yeyak-4ojjpq",
-   "org": "yeyak",
-   "title": "[일일/어린이] AI는 마법사일까? - 꼬마 AI탐정단의 세 가지 미션",
-   "facility": "서울로봇인공지능과학관",
-   "category": "교육강좌 > 자연/과학",
-   "target": "어린이(2017~2020년생)",
-   "ageTags": [
-    "elem-low",
-    "elem-high"
-   ],
-   "programStart": "2026-12-04",
-   "programEnd": "2026-12-27",
-   "schedule": "13:00~14:00",
-   "sessions": null,
-   "applyStart": "2026-12-04",
-   "applyEnd": "2026-12-26",
-   "applyMethod": "온라인 예약 (서울시 공공서비스예약) · 12/04 10:00부터",
-   "capacity": null,
-   "applied": null,
-   "fee": 0,
-   "feeText": "무료",
-   "statusText": "접수종료",
-   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261203153112452771",
-   "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796282806827C1R7S7UKQ5U1EBPNMR3KGYYLG",
-   "description": "서울로봇인공지능과학관 협업 프로그램 AI는 마법사일까? -꼬마 AI탐정단의 세 가지 미션- \"AI가 상상 속 친구를 불러낼 수 있을까요?\"🤖✨ 선생님과 함께 AI의 신기하고 특별한 능력을 직접 만나보고 🎲부모님과 함께하는 즐거운 게임 속에서 AI를 똑똑하고 안전하게 사용하는 방법도 자연스럽게 배워요. ☃️겨울방학, 가족과 함께 AI와 친구가 되는 특별한 시간을 만들어보세요.🪄 ⭐아이와 보호자가 함께 참여하는 가족 프로그램입니다.⭐ 많은 관심과 참여를 기다립니다. ____________________________ _______…",
-   "area": "창동",
-   "firstSeen": "2026-12-04"
   },
   {
    "id": "yeyak-194nbiu",
