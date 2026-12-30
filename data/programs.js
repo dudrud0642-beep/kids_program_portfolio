@@ -1,7 +1,7 @@
 /* 자동 생성: scripts/build-data.js — 직접 고치지 말고 data/raw/의 수집 결과를 고친 뒤 다시 실행하세요 */
 window.KIDS_DATA = {
  "region": "도봉구",
- "collectedAt": "2026-12-29",
+ "collectedAt": "2026-12-30",
  "types": [
   {
    "key": "library",
@@ -44,7 +44,7 @@ window.KIDS_DATA = {
    "note": null,
    "method": "public",
    "statusKey": "seoul-api",
-   "collectedAt": "2026-12-29"
+   "collectedAt": "2026-12-30"
   },
   {
    "key": "childcare",
@@ -1016,35 +1016,6 @@ window.KIDS_DATA = {
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "yeyak-1965p0b",
-   "org": "yeyak",
-   "title": "서울시립 사진미술관 : 작가와의 대화 vol.4 이의록&정애리",
-   "facility": "서울시립 사진미술관",
-   "category": "문화체험 > 문화행사",
-   "target": "제한없음(어린이 수업 제외)",
-   "ageTags": [
-    "elem-low",
-    "elem-high"
-   ],
-   "programStart": "2027-01-23",
-   "programEnd": "2027-01-23",
-   "schedule": null,
-   "sessions": null,
-   "applyStart": "2026-12-28",
-   "applyEnd": "2027-01-21",
-   "applyMethod": "온라인 예약 (서울시 공공서비스예약) · 12/28 15:00부터",
-   "capacity": null,
-   "applied": null,
-   "fee": 0,
-   "feeText": "무료",
-   "statusText": "접수중",
-   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261224155633381129",
-   "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1798097172338GPWC509ZJL7WI80J7HUWB2ON3",
-   "description": "전시 연계 프로그램 〈사진의 이웃들〉 〈사진의 이웃들〉은 서울시립 사진미술관《눈을 감으면》의 전시 연계 프로그램으로 사진 곁에 있는 이웃 분야의 언어를 교차하며 생각해 보는 자리입니다. 작가의 작업 세계를 가로지르는 방법론을 연구자와 마주 앉아 함께 읽어 나갑니다. 사진과 사진이 바꿔 온 이웃 세계를 바라볼 때, 무엇이 새롭게 보일까요? 참여 작가와 각 분야의 이야기를 함께 듣는〈작가와의 대화〉, 천문학과 매체미학의 시선으로 전시의 물음을 넓혀 보는 강연〈전문가의 렌즈〉, 산과 밤하늘의 풍경을 촬영하는 기법과, 작은 구멍 하나로 직…",
-   "area": "창동",
-   "firstSeen": "2026-12-28"
-  },
-  {
    "id": "yeyak-r5jtit",
    "org": "yeyak",
    "title": "서울시립 사진미술관 : 작가와의 대화 vol.2 김규식&유운성",
@@ -1095,9 +1066,38 @@ window.KIDS_DATA = {
    "applied": null,
    "fee": 0,
    "feeText": "무료",
-   "statusText": "접수중",
+   "statusText": "예약마감",
    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261224155201798916",
    "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17980952386380GBJO82B0GBZU5VAYOK11HS3E",
+   "description": "전시 연계 프로그램 〈사진의 이웃들〉 〈사진의 이웃들〉은 서울시립 사진미술관《눈을 감으면》의 전시 연계 프로그램으로 사진 곁에 있는 이웃 분야의 언어를 교차하며 생각해 보는 자리입니다. 작가의 작업 세계를 가로지르는 방법론을 연구자와 마주 앉아 함께 읽어 나갑니다. 사진과 사진이 바꿔 온 이웃 세계를 바라볼 때, 무엇이 새롭게 보일까요? 참여 작가와 각 분야의 이야기를 함께 듣는〈작가와의 대화〉, 천문학과 매체미학의 시선으로 전시의 물음을 넓혀 보는 강연〈전문가의 렌즈〉, 산과 밤하늘의 풍경을 촬영하는 기법과, 작은 구멍 하나로 직…",
+   "area": "창동",
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "yeyak-1965p0b",
+   "org": "yeyak",
+   "title": "서울시립 사진미술관 : 작가와의 대화 vol.4 이의록&정애리",
+   "facility": "서울시립 사진미술관",
+   "category": "문화체험 > 문화행사",
+   "target": "제한없음(어린이 수업 제외)",
+   "ageTags": [
+    "elem-low",
+    "elem-high"
+   ],
+   "programStart": "2027-01-23",
+   "programEnd": "2027-01-23",
+   "schedule": null,
+   "sessions": null,
+   "applyStart": "2026-12-28",
+   "applyEnd": "2027-01-21",
+   "applyMethod": "온라인 예약 (서울시 공공서비스예약) · 12/28 15:00부터",
+   "capacity": null,
+   "applied": null,
+   "fee": 0,
+   "feeText": "무료",
+   "statusText": "예약마감",
+   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261224155633381129",
+   "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1798097172338GPWC509ZJL7WI80J7HUWB2ON3",
    "description": "전시 연계 프로그램 〈사진의 이웃들〉 〈사진의 이웃들〉은 서울시립 사진미술관《눈을 감으면》의 전시 연계 프로그램으로 사진 곁에 있는 이웃 분야의 언어를 교차하며 생각해 보는 자리입니다. 작가의 작업 세계를 가로지르는 방법론을 연구자와 마주 앉아 함께 읽어 나갑니다. 사진과 사진이 바꿔 온 이웃 세계를 바라볼 때, 무엇이 새롭게 보일까요? 참여 작가와 각 분야의 이야기를 함께 듣는〈작가와의 대화〉, 천문학과 매체미학의 시선으로 전시의 물음을 넓혀 보는 강연〈전문가의 렌즈〉, 산과 밤하늘의 풍경을 촬영하는 기법과, 작은 구멍 하나로 직…",
    "area": "창동",
    "firstSeen": "2026-12-28"
@@ -1112,11 +1112,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-29",
+   "programStart": "2026-12-30",
    "programEnd": "2027-01-11",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-29",
+   "applyStart": "2026-12-30",
    "applyEnd": "2027-01-11",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1140,11 +1140,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-29",
+   "programStart": "2026-12-30",
    "programEnd": "2027-01-11",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-29",
+   "applyStart": "2026-12-30",
    "applyEnd": "2027-01-11",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1168,11 +1168,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-29",
+   "programStart": "2026-12-30",
    "programEnd": "2027-01-11",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-29",
+   "applyStart": "2026-12-30",
    "applyEnd": "2027-01-11",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1196,11 +1196,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-29",
+   "programStart": "2026-12-30",
    "programEnd": "2027-01-11",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-29",
+   "applyStart": "2026-12-30",
    "applyEnd": "2027-01-11",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1224,11 +1224,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-29",
+   "programStart": "2026-12-30",
    "programEnd": "2027-01-11",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-29",
+   "applyStart": "2026-12-30",
    "applyEnd": "2027-01-11",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1252,11 +1252,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-29",
+   "programStart": "2026-12-30",
    "programEnd": "2027-01-11",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-29",
+   "applyStart": "2026-12-30",
    "applyEnd": "2027-01-11",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1280,11 +1280,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-29",
+   "programStart": "2026-12-30",
    "programEnd": "2027-01-11",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-29",
+   "applyStart": "2026-12-30",
    "applyEnd": "2027-01-11",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
@@ -1308,11 +1308,11 @@ window.KIDS_DATA = {
    "ageTags": [
     "preschool"
    ],
-   "programStart": "2026-12-29",
+   "programStart": "2026-12-30",
    "programEnd": "2027-01-11",
    "schedule": null,
    "sessions": null,
-   "applyStart": "2026-12-29",
+   "applyStart": "2026-12-30",
    "applyEnd": "2027-01-11",
    "applyMethod": "온라인 예약 (서울시 공공서비스예약)",
    "capacity": null,
