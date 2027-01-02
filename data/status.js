@@ -1,13 +1,13 @@
 /* 자동 생성: scripts/update.js — 출처별 마지막 수집 결과 */
 window.KIDS_STATUS = {
- "updatedAt": "2027-01-01T10:45+09:00",
+ "updatedAt": "2027-01-02T10:46+09:00",
  "sources": {
   "seoul-api": {
    "name": "서울시 공공서비스예약",
    "schedule": "daily",
    "ok": true,
-   "lastAttempt": "2027-01-01T10:45+09:00",
-   "lastSuccess": "2027-01-01T10:45+09:00",
+   "lastAttempt": "2027-01-02T10:46+09:00",
+   "lastSuccess": "2027-01-02T10:46+09:00",
    "count": 339,
    "error": null
   },
